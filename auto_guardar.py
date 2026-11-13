@@ -2,7 +2,7 @@ import os
 import time
 from PIL import ImageGrab
 
-# Guarda todo en una carpeta unica 'img/general' dentro del proyecto
+# Guarda todo en una carpeta unica 'img/general' dentro del proyecto python auto_guardar.py
 CARPETA_DESTINO = os.path.join(os.getcwd(), "img", "general")
 os.makedirs(CARPETA_DESTINO, exist_ok=True)
 
