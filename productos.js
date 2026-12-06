@@ -39,7 +39,7 @@ const products = [
     {
         id: 14003,
         name: 'Caja Sorpresa Figuras Miniatura de agentes de VALORANT',
-        game: 'Riotgames',
+        game: 'Riot Games',
         variants: [
             { name: 'Unidad (Aleatorio)', price: 76.00 },
             { name: 'Pack Completo (x12)', price: 820.00 }
@@ -4077,17 +4077,17 @@ const products = [
     },
     {
         id: 8006,
-        name: 'Etiqueta de Equipaje / Luggage Tag ANIMO',
+        name: 'Etiqueta de Equipaje / Luggage Tag ANIIMO',
         game: 'ANIIMO',
         price: 40.00,
         gallery: [
             'img/Aniimo/Etiquetaequipaje.png'
         ],
-        desc: 'Etiqueta de equipaje / identificador para maleta con silueta de camper oficial de ANIMO, producido por Pawprint Studio. Confeccionada en cuero sintético PU de alta calidad con ilustración frontal impresa en HD, ventana trasera transparente con tarjeta de identificación de datos (nombre y teléfono) y correa de sujeción ajustable con hebilla metálica. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Etiqueta de equipaje / identificador para maleta con silueta de camper oficial de ANIIMO, producido por Pawprint Studio. Confeccionada en cuero sintético PU de alta calidad con ilustración frontal impresa en HD, ventana trasera transparente con tarjeta de identificación de datos (nombre y teléfono) y correa de sujeción ajustable con hebilla metálica. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8007,
-        name: 'Insignia Metálica Circular ANIMO',
+        name: 'Insignia Metálica Circular ANIIMO',
         game: 'ANIIMO',
         price: 18.00,
         variants: [
@@ -4097,11 +4097,11 @@ const products = [
         gallery: [
             'img/Aniimo/insignia.5v.png'
         ],
-        desc: 'Insignia metálica circular coleccionable oficial de ANIMO, producida por Pawprint Studio. Fabricada en base metálica de alta calidad con impresión HD de las criaturas/mascotas del juego, acabado suave al tacto y enganche posterior de alfiler. Disponible por unidad individual o en pack con la colección completa de 5 personajes. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Insignia metálica circular coleccionable oficial de ANIIMO, producida por Pawprint Studio. Fabricada en base metálica de alta calidad con impresión HD de las criaturas/mascotas del juego, acabado suave al tacto y enganche posterior de alfiler. Disponible por unidad individual o en pack con la colección completa de 5 personajes. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8008,
-        name: 'Marco de Acrílico para Fotos ANIMO',
+        name: 'Marco de Acrílico para Fotos ANIIMO',
         game: 'ANIIMO',
         price: 28.00,
         variants: [
@@ -4111,51 +4111,51 @@ const products = [
         gallery: [
             'img/Aniimo/Marcoacrilic.png'
         ],
-        desc: 'Marco de acrílico portafotos / marco exhibidor con diseño temático oficial de ANIMO, producido por Pawprint Studio. Fabricado en acrílico transparente de alta definición con ranura para insertar fotos o photocards, bordes decorados con ilustraciones de criaturas/mascotas y base rígida de soporte. Disponible por unidad individual o en pack completo de 5 modelos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Marco de acrílico portafotos / marco exhibidor con diseño temático oficial de ANIIMO, producido por Pawprint Studio. Fabricado en acrílico transparente de alta definición con ranura para insertar fotos o photocards, bordes decorados con ilustraciones de criaturas/mascotas y base rígida de soporte. Disponible por unidad individual o en pack completo de 5 modelos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8009,
-        name: 'Stand de Acrílico Multicapa Escenario ANIMO',
+        name: 'Stand de Acrílico Multicapa Escenario ANIIMO',
         game: 'ANIIMO',
         price: 74.00,
         gallery: [
             'img/Aniimo/Setacrilicdiadepartida.png'
         ],
-        desc: 'Set de diorama / standee de acrílico multicapa con diseño de escenario de estación / parada oficial de ANIMO, producido por Pawprint Studio. Fabricado en acrílico transparente de alta definición con piezas encajables que incluyen fondo, letrero, banca y múltiples personajes/mascotas para armar una escena tridimensional completa sobre una base fija. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Set de diorama / standee de acrílico multicapa con diseño de escenario de estación / parada oficial de ANIIMO, producido por Pawprint Studio. Fabricado en acrílico transparente de alta definición con piezas encajables que incluyen fondo, letrero, banca y múltiples personajes/mascotas para armar una escena tridimensional completa sobre una base fija. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8010,
-        name: 'Estuche Carpeta para Billetes y Cards ANIMO',
+        name: 'Estuche Carpeta para Billetes y Cards ANIIMO',
         game: 'ANIIMO',
         price: 34.00,
         gallery: [
             'img/Aniimo/capetasalida.png'
         ],
-        desc: 'Estuche portadocumentos y organizador de tickets/cards estilo maleta con asa oficial de ANIMO, producido por Pawprint Studio. Confeccionado en plástico rígido resistente con diseño impreso HD en tonos pasteles, ilustración central de los personajes, broche de cierre seguro y asa superior para fácil transporte. Ideal para almacenar y proteger tickets conmemorativos, boletos, sobres OPP y cards de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Estuche portadocumentos y organizador de tickets/cards estilo maleta con asa oficial de ANIIMO, producido por Pawprint Studio. Confeccionado en plástico rígido resistente con diseño impreso HD en tonos pasteles, ilustración central de los personajes, broche de cierre seguro y asa superior para fácil transporte. Ideal para almacenar y proteger tickets conmemorativos, boletos, sobres OPP y cards de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8011,
-        name: 'Bolso Cosmetiquero Transparente ANIMO',
+        name: 'Bolso Cosmetiquero Transparente ANIIMO',
         game: 'ANIIMO',
         price: 52.00,
         gallery: [
             'img/Aniimo/Setacrilicdiadepartida.png'
         ],
-        desc: 'Bolso cosmetiquero transparente oficial de ANIMO, producido por Pawprint Studio. Confeccionado en PVC/PU impermeable con ventana frontal transparente, ilustración HD de la escena de personajes en la estación, bordes reforzados en tono verde pastel y cierre de cremallera superior suave. Ideal para organizar artículos de cuidado personal, cosméticos o accesorios de viaje. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Bolso cosmetiquero transparente oficial de ANIIMO, producido por Pawprint Studio. Confeccionado en PVC/PU impermeable con ventana frontal transparente, ilustración HD de la escena de personajes en la estación, bordes reforzados en tono verde pastel y cierre de cremallera superior suave. Ideal para organizar artículos de cuidado personal, cosméticos o accesorios de viaje. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8012,
-        name: 'Gorro de Pescador ANIMO',
+        name: 'Gorro de Pescador ANIIMO',
         game: 'ANIIMO',
         price: 110.00,
         gallery: [
             'img/Aniimo/Sombreoropescador.png'
         ],
-        desc: 'Gorro de pescador / sombrero tipo bucket oficial de ANIMO, producido por Pawprint Studio. Confeccionado en algodón textil de alta calidad en tono azul claro grisáceo, con parche bordado de personaje en el ala, etiqueta temática central de la estación, detalles de bordado blanco y borde inferior con acabado deshilachado de estilo urbano y forro con patrón a rayas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Gorro de pescador / sombrero tipo bucket oficial de ANIIMO, producido por Pawprint Studio. Confeccionado en algodón textil de alta calidad en tono azul claro grisáceo, con parche bordado de personaje en el ala, etiqueta temática central de la estación, detalles de bordado blanco y borde inferior con acabado deshilachado de estilo urbano y forro con patrón a rayas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8000,
-        name: 'Peluche Mascotas ANIMO',
+        name: 'Peluche Mascotas ANIIMO',
         game: 'ANIIMO',
         price: 68.00,
         variants: [
@@ -4165,21 +4165,21 @@ const products = [
         gallery: [
             'img/Aniimo/animo_pawprint_studio_peluches_mascotas.png'
         ],
-        desc: 'Peluche coleccionable oficial de la serie ANIMO de Pawprint Studio. Disponible en tres adorables personajes con textura afelpada ultrasuave, finos detalles bordados y acabados de alta calidad. Opción de compra individual o set completo de 3 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche coleccionable oficial de la serie ANIIMO de Pawprint Studio. Disponible en tres adorables personajes con textura afelpada ultrasuave, finos detalles bordados y acabados de alta calidad. Opción de compra individual o set completo de 3 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8001,
-        name: 'Set de Pins Esmaltados en Caja Decorativa ANIMO',
+        name: 'Set de Pins Esmaltados en Caja Decorativa ANIIMO',
         game: 'ANIIMO',
         price: 100.00,
         gallery: [
             'img/Aniimo/animo_pawprint_studio_set_pins_metalicos_mascotas_caja_ventana.png'
         ],
-        desc: 'Set de pins esmaltados coleccionables oficiales de la serie ANIMO de Pawprint Studio. Incluye insignias metálicas con acabado esmaltado de alta calidad y detalles vibrantes de las criaturas de ANIMO, presentados en un empaque especial de exhibición tipo diorama. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Set de pins esmaltados coleccionables oficiales de la serie ANIIMO de Pawprint Studio. Incluye insignias metálicas con acabado esmaltado de alta calidad y detalles vibrantes de las criaturas de ANIIMO, presentados en un empaque especial de exhibición tipo diorama. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8002,
-        name: 'Llavero Acrílico Mascotas ANIMO',
+        name: 'Llavero Acrílico Mascotas ANIIMO',
         game: 'ANIIMO',
         variants: [
             { name: 'Unidad (A elección', price: 34.00 },
@@ -4188,7 +4188,7 @@ const products = [
         gallery: [
             'img/Aniimo/animo_pawprint_studio_llaveros_acrilicos_mascotas.png'
         ],
-        desc: 'Llavero acrílico coleccionable oficial de la serie ANIMO de Pawprint Studio. Fabricado en acrílico transparente de alta durabilidad con impresión a doble cara de alta resolución y mosquetón metálico para sujetar a llaves o bolsos. Opción de compra individual o pack completo de 3 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Llavero acrílico coleccionable oficial de la serie ANIIMO de Pawprint Studio. Fabricado en acrílico transparente de alta durabilidad con impresión a doble cara de alta resolución y mosquetón metálico para sujetar a llaves o bolsos. Opción de compra individual o pack completo de 3 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8003,
@@ -4198,21 +4198,21 @@ const products = [
         gallery: [
             'img/Aniimo/animo_pawprint_studio_alfombra_alfombrilla.png'
         ],
-        desc: 'Alfombra decorativa de piso oficial de la serie ANIMO de Pawprint Studio. Diseño troquelado con ilustración de mascota recostada sobre césped verde, elaborada en tejido afelpado de alta densidad suave al tacto y base antideslizante para mayor seguridad. Ideal para dormitorio o zona de descanso. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Alfombra decorativa de piso oficial de la serie ANIIMO de Pawprint Studio. Diseño troquelado con ilustración de mascota recostada sobre césped verde, elaborada en tejido afelpado de alta densidad suave al tacto y base antideslizante para mayor seguridad. Ideal para dormitorio o zona de descanso. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8004,
-        name: 'Set de Clips Decorativos ANIMO',
+        name: 'Set de Clips Decorativos ANIIMO',
         game: 'ANIIMO',
         price: 22.00,
         gallery: [
             'img/Aniimo/animo_pawprint_studio_set_clips_marcadores_acrilicos_mascotas.png'
         ],
-        desc: 'Set de clips decorativos coleccionables oficiales de la serie ANIMO de Pawprint Studio. Incluye diversos diseños de las criaturas de ANIMO en un soporte de libreta/exhibidor temático. Impresión de alta definición con acabado brillante y resistente. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Set de clips decorativos coleccionables oficiales de la serie ANIIMO de Pawprint Studio. Incluye diversos diseños de las criaturas de ANIIMO en un soporte de libreta/exhibidor temático. Impresión de alta definición con acabado brillante y resistente. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         id: 8005,
-        name: 'Títeres de Mano de Peluche ANIMO',
+        name: 'Títeres de Mano de Peluche ANIIMO',
         game: 'ANIIMO',
         price: 64.00,
         variants: [
@@ -4222,7 +4222,7 @@ const products = [
         gallery: [
             'img/Aniimo/animo_pawprint_studio_titeres_guantes_limpieza_mascotas.png'
         ],
-        desc: 'Títeres de mano de peluche oficiales de la serie ANIMO de Pawprint Studio. Elaborados en felpa suave de alta calidad con acabados bordados, ideales para entretenimiento, decoración o colección. Disponibles en dos adorables modelos. Opción de compra individual o set completo de 2 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Títeres de mano de peluche oficiales de la serie ANIIMO de Pawprint Studio. Elaborados en felpa suave de alta calidad con acabados bordados, ideales para entretenimiento, decoración o colección. Disponibles en dos adorables modelos. Opción de compra individual o set completo de 2 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     /* ------------------------------------------------------------------- GF11000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- GF11000 ------------------------------------------------------------------------------------------------ */
@@ -5506,7 +5506,7 @@ const products = [
     {
         id: 14000,
         name: 'Set de Pins Blind Box HEARTSTEEL',
-        game: 'Riotgames',
+        game: 'Riot Games',
         price: 43.00,
         variants: [
             { name: 'Unidad (Aleatorio)', price: 43.00 },
@@ -5521,7 +5521,7 @@ const products = [
     {
         id: 14001,
         name: 'Caja sorpresa de Keycaps Decorativos para Teclado',
-        game: 'Riotgames',
+        game: 'Riot Games',
         price: 61.00,
         variants: [
             { name: 'Unidad (Aleatorio)', price: 61.00 },
@@ -5537,7 +5537,7 @@ const products = [
     {
         id: 14002,
         name: 'Colgante de Peluche Agentes de VALORANT',
-        game: 'Riotgames',
+        game: 'Riot Games',
         price: 55.00,
         gallery: [
             'img/Riotgames/Blind Box/valorant_bilibili_goods_peluches_colgantes_agentes_grupo.png'

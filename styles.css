@@ -220,7 +220,7 @@ header {
 .filter-btn[onclick*="'Stella Sora'"]::before { background-color: #6D28D9; }
 .filter-btn[onclick*="'Reverse: 1999'"]::before { background-color: #B45309; }
 .filter-btn[onclick*="'Love and Deepspace'"]::before { background-color: #F43F5E; }
-.filter-btn[onclick*="'Riotgames'"]::before { background-color: #EF4444; }
+.filter-btn[onclick*="'Riot Games'"]::before { background-color: #EF4444; }
 
 .filter-btn:hover {
     border-color: #A5B4FC;

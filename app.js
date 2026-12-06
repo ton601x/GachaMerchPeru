@@ -22,7 +22,7 @@ const FRANCHISE_COLORS = {
     'Stella Sora': '#6D28D9',
     'Reverse: 1999': '#B45309',
     'Love and Deepspace': '#F43F5E',
-    'Riotgames': '#EF4444'
+    'Riot Games': '#EF4444'
 };
 
 let cart = [];
