@@ -569,9 +569,9 @@ function changeVariant() {
 function addToCartWithVariant(product, variant) {
     const itemPrice = variant ? variant.price : product.price;
     const itemName = variant ? `${product.name} (${variant.name})` : product.name;
-    const itemId = variant ? `${product.id}-${variant.name}` : product.id;
+    const itemId = variant ? `${product.id}-${variant.name}` : String(product.id);
 
-    const existing = cart.find(item => item.cartId === itemId);
+    const existing = cart.find(item => String(item.cartId) === itemId);
 
     if (existing) {
         existing.quantity += 1;
@@ -588,7 +588,7 @@ function addToCartWithVariant(product, variant) {
 }
 
 function removeFromCart(cartId) {
-    cart = cart.filter(item => item.cartId !== cartId);
+    cart = cart.filter(item => String(item.cartId) !== String(cartId));
     updateCartUI();
 }
 
@@ -603,9 +603,10 @@ function updateCartUI() {
             const el = document.createElement('div');
             el.className = 'cart-item';
             el.innerHTML = `
-                <span>${item.quantity}x ${item.name}</span>
-                <span>S/ ${(item.price * item.quantity).toFixed(2)} <button onclick="removeFromCart('${item.cartId}')" style="margin-left:10px; cursor:pointer; background:none; border:none; color:red; font-weight:bold;">X</button></span>
+                <span>${item.quantity}x ${escapeHtml(item.name)}</span>
+                <span>S/ ${(item.price * item.quantity).toFixed(2)} <button type="button" style="margin-left:10px; cursor:pointer; background:none; border:none; color:red; font-weight:bold;">X</button></span>
             `;
+            el.querySelector('button').addEventListener('click', () => removeFromCart(item.cartId));
             cartItemsContainer.appendChild(el);
         });
     }
