@@ -1,6 +1,5 @@
 const products = [
     {
-        id: 1052,
         name: 'Teclado Mecánico Temático Bangboo Tidal Noise Zenless Zone Zero',
         game: 'Zenless Zone Zero',
         price: 820.00,
@@ -15,10 +14,9 @@ const products = [
         desc: 'Teclado mecánico de colección con diseño temático de Bangboo oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Cuenta con estructura personalizada de alta resistencia, keycaps con arte conceptual impreso, iluminación temática y acabados de edición especial. Disponible en opción individual o en combo bundle que incluye alfombrilla para escritorio y reposamuñecas a juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3028,
         name: 'Accesorios Personalizados para Teclado Tidal Noise Zenless Zone Zero',
         game: 'Zenless Zone Zero',
-        price: 30.00,
+        price: 32.00,
         variants: [
             { name: 'Juego de Piezas', price: 32.00 },
             { name: 'Alfombrilla para Escritorio', price: 100.00 },
@@ -37,9 +35,9 @@ const products = [
         desc: 'Línea oficial de accesorios personalizados para teclado de la colección "Tidal Noise" de Zenless Zone Zero, producida por miHoYo / HoYoverse. Disponible en opciones individuales que incluyen juego de piezas de repuesto/decorativas (keycaps) de alta durabilidad, alfombrilla antideslizante para escritorio con impresión de alta definición, y reposamuñecas ergonómico con acabados temáticos de la serie. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 14003,
         name: 'Caja Sorpresa Figuras Miniatura de agentes de VALORANT',
         game: 'Riot Games',
+        price: 76.00,
         variants: [
             { name: 'Unidad (Aleatorio)', price: 76.00 },
             { name: 'Pack Completo (x12)', price: 820.00 }
@@ -52,7 +50,6 @@ const products = [
         desc: 'Colección de figuras miniatura en caja ciega (Blind Box) de los agentes de VALORANT. Diseños estilo chibi detallados con bases individuales, ideales para exhibición y colección. Disponible en unidad aleatoria o en pack completo de 12 unidades sin repetir. Producto oficial de Riot Games con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 15000,
         name: 'Stand Acrílico Colaboración Lawson',
         game: 'Neverness to Everness',
         price: 48.00,
@@ -62,7 +59,6 @@ const products = [
         desc: 'Stand de acrílico conmemorativo de la colaboración oficial entre Neverness to Everness y Lawson. Disponible en versiones de los personajes Lacrimosa, Mint y Blackbird vistiendo atuendos temáticos de la tienda. Fabricado en acrílico de alta densidad con base decorada e impresión de alta resolución. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 15001,
         name: 'Peluche Colaboración Lawson',
         game: 'Neverness to Everness',
         price: 92.00,
@@ -72,9 +68,9 @@ const products = [
         desc: 'Peluche coleccionable conmemorativo de la colaboración oficial entre Neverness to Everness y Lawson. Disponible en versiones de los personajes Lacrimosa, Mint y Blackbird con trajes temáticos removibles de la tienda mediante cierre de velcro. Confeccionado en tela ultrasuave con acabados y costuras de alta calidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2022,
         name: 'Figuras Chibi Serie Cuties x APEX-TOYS',
         game: 'Arknights Endfield',
+        price: 170.00,
         variants: [
             { name: 'Perlica', price: 170.00 },
             { name: 'Administradora (Femenina)', price: 170.00 }
@@ -87,9 +83,9 @@ const products = [
         desc: 'Figuras coleccionables versión Q (chibi) de la serie Cuties oficiales de Arknights: Endfield, desarrolladas por APEX-TOYS en colaboración con Hypergryph. Incluye a los personajes Perlica y la Edministradora acompañadas de pequeños accesorios y criaturitas. Esculpidas en PVC/ABS con acabados y pintado de alta calidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2021,
         name: 'Figuras Chibi Serie ChatChat',
         game: 'Arknights Endfield',
+        price: 148.00,
         variants: [
             { name: 'Zhuang Fangyi', price: 148.00 },
             { name: 'Tangtang', price: 148.00 },
@@ -103,7 +99,6 @@ const products = [
         desc: 'Figuras coleccionables versión Q (chibi) de la serie ChatChat oficiales de Arknights: Endfield, producidas por Hypergryph. Incluye a los personajes Zhuang Fangyi y Tangtang con accesorios de mesa de té y detalles expresivos finamente moldeados en PVC/ABS. Disponibles individualmente o en set completo de 2 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1051,
         name: 'Control Inalámbrico Edición Especial Angels Box Set',
         game: 'Zenless Zone Zero',
         price: 900.00,
@@ -113,7 +108,6 @@ const products = [
         desc: 'Set de mando inalámbrico de edición especial temática Angels oficial de Zenless Zone Zero. Incluye control personalizado con diseño de alta precisión, estuche rígido de transporte con logotipo bordado, accesorios intercambiables para joysticks y grips, base de carga decorativa y empaque de colección exclusivo. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3000,
         name: 'Peluche Chibi - Serie Festín de los Dioses',
         game: 'Genshin Impact',
         price: 260.00,
@@ -123,7 +117,6 @@ const products = [
         desc: 'Peluche coleccionable de felpa suave de la serie de personajes y Arcontes oficial de Genshin Impact, producido por miHoYo / Hoyoverse. Confeccionado con telas de alta calidad, bordados detallados y accesorios en miniatura característicos de cada personaje. Disponible en varios modelos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11014,
         name: 'Reloj Táctico Temático Klukai',
         game: 'Girls Frontline',
         price: 230.00,
@@ -145,13 +138,12 @@ const products = [
     /* ------------------------------------------------------------------- ZZZ1000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- ZZZ1000 ------------------------------------------------------------------------------------------------ */
     {
-        id: 1000,
         name: 'Zero x Flash Soul Serie de Cartas Coleccionables 2',
         game: 'Zenless Zone Zero',
-        price: 175.00,
+        price: 15.00,
         variants: [
-            { name: 'Pack Completo (16 Sobres)', price: 175.00 },
-            { name: 'Unidad (1 Sobre)', price: 15.00 }
+            { name: 'Unidad (1 Sobre)', price: 15.00 },
+            { name: 'Pack Completo (16 Sobres)', price: 175.00 }
         ],
         gallery: [
             'img/ZZZ/Productos general/Cartes Flash vol2.png',
@@ -161,7 +153,6 @@ const products = [
         desc: 'Coleccion de Cartas de colaboracion de Zenless Zone Zero x Flash Soul Vol2. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1001,
         name: 'Serie Shadow - Insignia',
         game: 'Zenless Zone Zero',
         price: 22.00,
@@ -194,7 +185,6 @@ const products = [
         desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1002,
         name: 'Serie Shadow - Porta Tarjeta / Llavero',
         game: 'Zenless Zone Zero',
         price: 35.00,
@@ -222,7 +212,6 @@ const products = [
         desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1003,
         name: 'Serie Cinema - Tarjeta / Card Coleccionable',
         game: 'Zenless Zone Zero',
         price: 32.00,
@@ -247,10 +236,9 @@ const products = [
             'img/ZZZ/Serie Cinema cartas coleccionables/Cinema_Card_ZZZ_18_Dan.png',
             'img/ZZZ/Serie Cinema cartas coleccionables/Cinema_Card_ZZZ_01_Spook_Shack.png'
         ],
-        desc: 'Serie Cinema: Tarjeta / Card coleccionable oficial de Zenless Zone Zero. Incluye acabados especiales de alta calidad y empaque protector original de miHoYo[cite: 4]. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Cinema: Tarjeta / Card coleccionable oficial de Zenless Zone Zero. Incluye acabados especiales de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1004,
         name: 'Serie Cinema - Placa de Acrílico',
         game: 'Zenless Zone Zero',
         price: 48.00,
@@ -280,10 +268,9 @@ const products = [
             'img/ZZZ/Serie Cinema acrílico (sin marco)/Cinema_Acrilico_17_Aria.png',
             'img/ZZZ/Serie Cinema acrílico (sin marco)/Cinema_Acrilico_18_Sunna.png'
         ],
-        desc: 'Serie Cinema: Placa de acrílico coleccionable oficial de Zenless Zone Zero. Incluye impresión de alta resolución y empaque protector original de miHoYo[cite: 5]. Disponible en opción solo acrílico o con base/stand exhibidor, y para variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Cinema: Placa de acrílico coleccionable oficial de Zenless Zone Zero. Incluye impresión de alta resolución y empaque protector original de miHoYo. Disponible en opción solo acrílico o con base/stand exhibidor, y para variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1005,
         name: 'Serie Cinema - Stand Exhibidor de Acrílico',
         game: 'Zenless Zone Zero',
         price: 78.00,
@@ -293,7 +280,6 @@ const products = [
         desc: 'Serie Cinema: Stand exhibidor de acrílico oficial de Zenless Zone Zero. Incluye marco protector con detalles temáticos de New Eridu, soporte de sobremesa y empaque original de miHoYo. Diseñado para colocar y exhibir las placas de acrílico de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1006,
         name: 'Serie Art - Figura / Stand Acrílico',
         game: 'Zenless Zone Zero',
         price: 55.00,
@@ -326,7 +312,6 @@ const products = [
         desc: 'Serie Art: Figura / Stand acrílico oficial de Zenless Zone Zero. Incluye base encajable con el logo de la serie, impresión a todo color y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1007,
         name: 'Serie Art - Insignia / Pin Metálico',
         game: 'Zenless Zone Zero',
         price: 24.00,
@@ -356,7 +341,6 @@ const products = [
         desc: 'Serie Art: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado brillante de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1008,
         name: 'Serie Chibi - Colgante / Llavero Acrílico',
         game: 'Zenless Zone Zero',
         price: 38.00,
@@ -382,7 +366,6 @@ const products = [
         desc: 'Serie Chibi: Colgante / Llavero de acrílico oficial de Zenless Zone Zero. Incluye argolla metálica resistente, dije complementario y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1009,
         name: 'Serie Chibi - Insignia / Pin Metálico',
         game: 'Zenless Zone Zero',
         price: 20.00,
@@ -411,7 +394,6 @@ const products = [
         desc: 'Serie Chibi: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1010,
         name: 'Serie HB2U - Tarjeta / Card Cumpleaños',
         game: 'Zenless Zone Zero',
         price: 35.00,
@@ -428,7 +410,6 @@ const products = [
         desc: 'Serie HB2U: Tarjeta / Card conmemorativa de cumpleaños oficial de Zenless Zone Zero. Incluye diseño estilo polaroid con acabados especiales y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1011,
         name: 'Serie Facciones - Insignia Metálica',
         game: 'Zenless Zone Zero',
         price: 52.00,
@@ -443,7 +424,6 @@ const products = [
         desc: 'Serie Facciones: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabados en relieve de alta calidad y empaque protector original de miHoYo. Disponible en variados modelos de facciones de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1012,
         name: 'Serie Radio Time - Colección Oficial',
         game: 'Zenless Zone Zero',
         price: 24.00,
@@ -458,7 +438,6 @@ const products = [
         desc: 'Serie Radio Time: Colección oficial de Zenless Zone Zero. Incluye acabados de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1013,
         name: 'Serie de Videos FM - Colección Oficial',
         game: 'Zenless Zone Zero',
         price: 20.00,
@@ -477,7 +456,6 @@ const products = [
         desc: 'Serie de Videos FM: Colección oficial de Zenless Zone Zero. Disponibles por pieza individual o en pack promocional completo. Incluye acabados de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1014,
         name: 'Series FES Animation CM - Colección Oficial',
         game: 'Zenless Zone Zero',
         price: 20.00,
@@ -508,7 +486,6 @@ const products = [
         desc: 'Series FES Animation CM: Colección oficial de Zenless Zone Zero. Puedes elegir el modelo o personaje de tu preferencia (no es aleatorio). Incluye acabados de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1015,
         name: 'Serie Metal',
         game: 'Zenless Zone Zero',
         price: 20.00,
@@ -523,7 +500,6 @@ const products = [
         desc: 'Serie Metal: Colección metálica coleccionable oficial de Zenless Zone Zero. El contenido es aleatorio al azar (blind pack). Incluye acabados metálicos de alta calidad y empaque sellado original de miHoYo. Disponible por unidad o en caja/pack de 10 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1016,
         name: 'Caja Sorpresa de Mini Insignias de Avatar de Agente',
         game: 'Zenless Zone Zero',
         price: 16.00,
@@ -542,7 +518,6 @@ const products = [
         desc: 'Caja sorpresa de mini insignias de avatar de agente oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar, disponible en 6 versiones distintas. Incluye acabados de alta calidad y empaque sellado original de miHoYo. Disponible por unidad o en pack de 8 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1017,
         name: 'Caja Sorpresa de Figuras en Miniatura Bangbu - Serie Hundred Flavors Kingdom',
         game: 'Zenless Zone Zero',
         price: 72.00,
@@ -558,7 +533,6 @@ const products = [
         desc: 'Serie Hundred Flavors Kingdom: Caja sorpresa de figuras en miniatura de Bangbu oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados de alta calidad, detalles pintados a mano y empaque sellado original de miHoYo. Disponible por unidad o en pack de 12 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1018,
         name: 'Caja Sorpresa de Figuras TinyAgents',
         game: 'Zenless Zone Zero',
         price: 75.00,
@@ -574,7 +548,6 @@ const products = [
         desc: 'Caja sorpresa de figuras TinyAgents oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabado detallado de alta calidad y empaque sellado original de miHoYo. Disponible por unidad o en pack de 12 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1019,
         name: 'Caja Sorpresa de Peluche del Reino Vegetal de Bangbu',
         game: 'Zenless Zone Zero',
         price: 85.00,
@@ -590,7 +563,6 @@ const products = [
         desc: 'Serie Reino Vegetal de Bangbu: Caja sorpresa de peluche oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados suaves de alta calidad, detalles bordados y empaque sellado original de miHoYo. Disponible por unidad o en pack de 6 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1020,
         name: 'Caja Sorpresa Mini Tarjeta Colgante - Serie Diario de Trabajos',
         game: 'Zenless Zone Zero',
         price: 30.00,
@@ -606,7 +578,6 @@ const products = [
         desc: 'Serie Diario de Trabajos: Caja sorpresa de mini tarjeta colgante oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados de alta calidad, enganche para colgar y empaque sellado original de miHoYo. Disponible por unidad o en pack de 9 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1021,
         name: 'Caja Sorpresa de Figuras - Serie Bomb Party',
         game: 'Zenless Zone Zero',
         price: 75.00,
@@ -622,7 +593,6 @@ const products = [
         desc: 'Serie Bomb Party: Caja sorpresa de figuras coleccionables oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados de alta calidad, detalles esculpidos y empaque sellado original de miHoYo. Disponible por unidad o en pack de 12 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1022,
         name: 'Caja Sorpresa de Bangboo Garden Kingdoms',
         game: 'Zenless Zone Zero',
         price: 95.00,
@@ -639,7 +609,6 @@ const products = [
         desc: 'Serie Bangboo Garden Kingdoms: Caja sorpresa coleccionable oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados de alta calidad y empaque sellado original de miHoYo. Disponible por paquete de 5 unidades o en pack completo de 12 paquetes. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1023,
         name: 'Caja Sorpresa de Llavero de Peluche Meowy Light',
         game: 'Zenless Zone Zero',
         price: 72.00,
@@ -654,7 +623,6 @@ const products = [
         desc: 'Serie Meowy Light: Caja sorpresa de llavero de peluche oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados suaves de alta calidad, enganche metálico y empaque sellado original de miHoYo. Disponible por unidad o en pack de 9 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1024,
         name: 'Caja Sorpresa - Serie Llavero de Peluche',
         game: 'Zenless Zone Zero',
         price: 51.00,
@@ -665,7 +633,6 @@ const products = [
         desc: 'Serie Llavero de Peluche: Caja sorpresa oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar. Incluye acabados suaves de alta calidad, enganche metálico y empaque sellado original de miHoYo. Disponible en variados modelos de la colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1025,
         name: 'Bangboo Standee Series Cool Bangboo',
         game: 'Zenless Zone Zero',
         price: 58.00,
@@ -681,7 +648,6 @@ const products = [
         desc: 'Serie Cool Bangboo Standee: Caja sorpresa de figura / stand de acrílico oficial de Zenless Zone Zero. El producto dentro de la caja es aleatorio al azar (cuenta con 2 versiones distintas de caja). Incluye base encajable, impresión de alta calidad y empaque sellado original de miHoYo. Disponible por unidad o en pack de 6 unidades. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1026,
         name: 'Serie Pascal - Almohada Larga de Felpa',
         game: 'Zenless Zone Zero',
         price: 180.00,
@@ -690,15 +656,15 @@ const products = [
             'img/ZZZ/Peluches/bangboo_cojin_cerdo.png',
             'img/ZZZ/Peluches/bangboo_cojin_sandia.png'
         ],
-        desc: 'Serie Pascal: Almohada larga de felpa oficial de Zenless Zone Zero[cite: 23]. Disponible en 3 versiones al mismo precio, puedes elegir la de tu preferencia (no es aleatorio)[cite: 23]. Incluye textura suave al tacto, bordados de alta calidad y empaque protector original de miHoYo[cite: 23]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Pascal: Almohada larga de felpa oficial de Zenless Zone Zero. Disponible en 3 versiones al mismo precio, puedes elegir la de tu preferencia (no es aleatorio). Incluye textura suave al tacto, bordados de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Acrílico con Escenario Gacha y Chibi',
         game: 'Zenless Zone Zero',
         price: 32.00,
         variants: [
-            { name: 'Escenario Completo con Personaje', price: 48.00 },
-            { name: 'Personaje Adicional', price: 32.00 }
+            { name: 'Personaje Adicional', price: 32.00 },
+            { name: 'Escenario Completo con Personaje', price: 48.00 }
         ],
         gallery: [
             'img/ZZZ/Productos general/escenarioacrilic.png',
@@ -707,7 +673,6 @@ const products = [
         desc: 'Soporte acrílico / diorama coleccionable estilo chibi con fondo de escenario urbano y altavoces oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en acrílico rígido transparente con impresión HD de gran calidad. Permite adquirir el escenario completo con personaje o sumar figuras de personajes adicionales para personalizar la escena. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1027,
         name: 'Póster de Coleccionista de la Serie de Cintas de Vídeo Random',
         game: 'Zenless Zone Zero',
         price: 36.00,
@@ -752,7 +717,6 @@ const products = [
         desc: 'Serie de Temporada Vol.11: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1028,
         name: 'Serie de Temporada Vol.10 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -773,7 +737,6 @@ const products = [
         desc: 'Serie de Temporada Vol.10: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1029,
         name: 'Serie de Temporada Vol.9 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -790,7 +753,6 @@ const products = [
         desc: 'Serie de Temporada Vol.9: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1030,
         name: 'Serie de Temporada Vol.8 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -807,7 +769,6 @@ const products = [
         desc: 'Serie de Temporada Vol.8: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1031,
         name: 'Serie de Temporada Vol.7 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -824,7 +785,6 @@ const products = [
         desc: 'Serie de Temporada Vol.7: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1032,
         name: 'Serie de Temporada Vol.6 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -846,7 +806,6 @@ const products = [
         desc: 'Serie de Temporada Vol.6: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1033,
         name: 'Serie de Temporada Vol.5 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -866,7 +825,6 @@ const products = [
         desc: 'Serie de Temporada Vol.5: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1034,
         name: 'Serie de Temporada Vol.4 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -884,7 +842,6 @@ const products = [
         desc: 'Serie de Temporada Vol.4: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1035,
         name: 'Serie de Temporada Vol.3 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -903,7 +860,6 @@ const products = [
         desc: 'Serie de Temporada Vol.3: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1036,
         name: 'Serie de Temporada Vol.2 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -923,7 +879,6 @@ const products = [
         desc: 'Serie de Temporada Vol.2: Colección oficial de Zenless Zone Zero. Todos los personajes de esta misma serie tienen el mismo precio por tipo de artículo. Puedes elegir el personaje de tu preferencia (no es aleatorio). Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1037,
         name: 'Serie de Temporada Vol.1 - Colección Completa',
         game: 'Zenless Zone Zero',
         price: 15.00,
@@ -956,7 +911,6 @@ const products = [
         desc: 'Dispositivo coleccionable oficial inspirado en el reproductor de cintas y cintas de audio retrofuturistas de Zenless Zone Zero. Diseñado con una estética industrial y urbana representativa de New Eridu, cuenta con ranura funcional para insertar cartuchos temáticos, botones de control texturizados, visor acrílico translúcido y acabados metálicos y mate de alta fidelidad estética. Disponible por separado como cinta de casete conmemorativa individual o la unidad completa del reproductor. Producto oficial producido bajo licencia de HoYoverse. Una pieza decorativa y funcional indispensable para los fanáticos de la estética de ZZZ. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1038,
         name: 'Enchufe Multifuncional de Nitruro de Galio - Serie Rapid Power',
         game: 'Zenless Zone Zero',
         price: 265.00,
@@ -967,7 +921,6 @@ const products = [
         desc: 'Serie Rapid Power: Enchufe/cargador multifuncional de nitruro de galio (GaN) oficial de Zenless Zone Zero. Modelo único (no cuenta con otras versiones de entrada). Diseño temático de alta tecnología, carga rápida eficiente y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1039,
         name: 'Cargador Rápido GaN Bangbu 35W / Funda de Silicona de Bangbu',
         game: 'Zenless Zone Zero',
         price: 45.00,
@@ -982,7 +935,6 @@ const products = [
         desc: 'Cargador rápido GaN Bangbu de 35W o funda de silicona de Bangbu oficial de Zenless Zone Zero. El cargador y la funda se venden por separado, con opción de elegir el diseño de la funda. Incluye empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1040,
         name: 'Adaptador de Carga Rápida de Tres Puertos GaN 140W - Serie Rapid Power Pro',
         game: 'Zenless Zone Zero',
         price: 315.00,
@@ -993,7 +945,6 @@ const products = [
         desc: 'Serie Rapid Power Pro: Adaptador de carga rápida de tres puertos GaN de 140W oficial de Zenless Zone Zero. Modelo único (no hay más diseños diferentes). Cuenta con alta potencia, diseño temático exclusivo y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1041,
         name: 'Batería Externa Portátil de Carga Rápida con Ensamblaje Ampliable - Serie Rapid Power Pro',
         game: 'Zenless Zone Zero',
         price: 165.00,
@@ -1008,10 +959,9 @@ const products = [
             'img/ZZZ/Serie Rapid Power/zzz_powerbank_10000mah_pantalla_led.png',
             'img/ZZZ/Serie Rapid Power/zzz_powerbank_10000mah_con_estuche.png'
         ],
-        desc: 'Serie Rapid Power Pro: Batería externa portátil de carga rápida con ensamblaje ampliable oficial de Zenless Zone Zero[cite: 20]. Permite seleccionar color y categoría según la preferencia[cite: 20]. Incluye diseño modular de alta precisión, acabados de calidad superior y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Rapid Power Pro: Batería externa portátil de carga rápida con ensamblaje ampliable oficial de Zenless Zone Zero. Permite seleccionar color y categoría según la preferencia. Incluye diseño modular de alta precisión, acabados de calidad superior y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1042,
         name: 'Cable de Datos de Carga Rápida con Resorte - Serie Rapid Power',
         game: 'Zenless Zone Zero',
         price: 65.00,
@@ -1023,10 +973,9 @@ const products = [
             'img/ZZZ/Serie Rapid Power/zzz_cable_coiled_usbc_a_usbc_naranja.png',
             'img/ZZZ/Serie Rapid Power/zzz_cable_coiled_usbc_a_lightning_naranja.png'
         ],
-        desc: 'Serie Rapid Power: Cable de datos de carga rápida con resorte oficial de Zenless Zone Zero[cite: 21]. Disponible en 2 versiones a elección (Tipo-C a Tipo-C o Tipo-C a Lightning)[cite: 21]. Diseño en espiral retráctil de alta durabilidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Rapid Power: Cable de datos de carga rápida con resorte oficial de Zenless Zone Zero. Disponible en 2 versiones a elección (Tipo-C a Tipo-C o Tipo-C a Lightning). Diseño en espiral retráctil de alta durabilidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1043,
         name: 'Cable de Datos de Carga Rápida Extendida 240W - Serie Rapid Power Pro',
         game: 'Zenless Zone Zero',
         price: 90.00,
@@ -1039,40 +988,36 @@ const products = [
             'img/ZZZ/Serie Rapid Power/zzz_cable_llavero_portatil_duo.png',
             'img/ZZZ/Serie Rapid Power/zzz_cable_plano_carga_rapida_naranja.png'
         ],
-        desc: 'Serie Rapid Power Pro: Cable de datos de carga rápida extendida de 240W oficial de Zenless Zone Zero[cite: 22]. Permite elegir color y categoría[cite: 22]. Soporta ultra carga rápida de hasta 240W con materiales reforzados y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Rapid Power Pro: Cable de datos de carga rápida extendida de 240W oficial de Zenless Zone Zero. Permite elegir color y categoría. Soporta ultra carga rápida de hasta 240W con materiales reforzados y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1044,
         name: 'Funda para iPhone - Serie Lucky Arrival (13/14/15/16/17)',
         game: 'Zenless Zone Zero',
         price: 115.00,
         gallery: [
             'img/ZZZ/Serie Urban Kit/zzz_funda_celular_vintage_texturizada_v2.png'
         ],
-        desc: 'Serie Lucky Arrival: Funda protectora para iPhone (compatible con modelos 13/14/15/16/17) oficial de Zenless Zone Zero[cite: 23]. Se puede elegir cualquiera de los 2 diseños disponibles[cite: 23]. Acabados de alta resistencia, textura de excelente agarre y empaque sellado original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Lucky Arrival: Funda protectora para iPhone (compatible con modelos 13/14/15/16/17) oficial de Zenless Zone Zero. Se puede elegir cualquiera de los 2 diseños disponibles. Acabados de alta resistencia, textura de excelente agarre y empaque sellado original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1045,
         name: 'Cinta de Embalaje - Urban Kit Series',
         game: 'Zenless Zone Zero',
         price: 28.00,
         gallery: [
             'img/ZZZ/Serie Urban Kit/zzz_funda_celular_vintage_texturizada.png'
         ],
-        desc: 'Urban Kit Series: Cinta de embalaje decorativa oficial de Zenless Zone Zero[cite: 20]. Disponible en 2 versiones al mismo precio (solo cambia el diseño)[cite: 20]. Ideal para personalizar empaques, cuadernos o proyectos creativos. Producto original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Urban Kit Series: Cinta de embalaje decorativa oficial de Zenless Zone Zero. Disponible en 2 versiones al mismo precio (solo cambia el diseño). Ideal para personalizar empaques, cuadernos o proyectos creativos. Producto original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1046,
         name: 'Bolsa de Almacenamiento - Urban Kit Series',
         game: 'Zenless Zone Zero',
         price: 135.00,
         gallery: [
             'img/ZZZ/Serie Urban Kit/zzz_cinta_adhesiva_decorativa.png'
         ],
-        desc: 'Urban Kit Series: Bolsa de peluches oficial de Zenless Zone Zero[cite: 21]. Modelo único estilo walkie-talkie / teléfono retro en felpa suave (no hay más diseños diferentes)[cite: 21]. Ideal para transportar o exhibir pequeños peluches y accesorios con estilo. Producto original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Urban Kit Series: Bolsa de peluches oficial de Zenless Zone Zero. Modelo único estilo walkie-talkie / teléfono retro en felpa suave (no hay más diseños diferentes). Ideal para transportar o exhibir pequeños peluches y accesorios con estilo. Producto original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1047,
         name: 'Cordón Multifuncional para Teléfono - Urban Kit Series',
         game: 'Zenless Zone Zero',
         price: 50.00,
@@ -1084,20 +1029,18 @@ const products = [
             'img/ZZZ/Serie Urban Kit/zzz_correas_sujetadoras_telefono_duo.png',
             'img/ZZZ/Serie Urban Kit/bangboo_bolso_mini_telefono_retro.png'
         ],
-        desc: 'Urban Kit Series: Cordón multifuncional para teléfono oficial de Zenless Zone Zero[cite: 22]. Cuenta con 2 versiones disponibles en colores distintos[cite: 22]. Fabricado con materiales de alta resistencia, enganche seguro y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Urban Kit Series: Cordón multifuncional para teléfono oficial de Zenless Zone Zero. Cuenta con 2 versiones disponibles en colores distintos. Fabricado con materiales de alta resistencia, enganche seguro y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1048,
         name: 'Linterna Lido Premium Series Skull & Gangster Bangbu',
         game: 'Zenless Zone Zero',
         price: 145.00,
         gallery: [
             'img/ZZZ/Serie Urban Kit/bangboo_lampara_noche_silicona_calavera.png'
         ],
-        desc: 'Lido Premium Series: Linterna / lámpara temática de Skull & Gangster Bangbu oficial de Zenless Zone Zero[cite: 23]. Modelo único (no existe otro color)[cite: 23]. Ofrece iluminación ambiental cálida, diseño detallado en relieve y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Lido Premium Series: Linterna / lámpara temática de Skull & Gangster Bangbu oficial de Zenless Zone Zero. Modelo único (no existe otro color). Ofrece iluminación ambiental cálida, diseño detallado en relieve y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1049,
         name: 'Soporte para Teléfono Inalámbrico Tipo Walkie-Talkie Bangbu - Serie Table',
         game: 'Zenless Zone Zero',
         price: 250.00,
@@ -1105,10 +1048,9 @@ const products = [
             'img/ZZZ/Serie Table/bangboo_soporte_celular_walkie_talkie_detalle.png',
             'img/ZZZ/Serie Table/bangboo_soporte_celular_walkie_talkie_par.png'
         ],
-        desc: 'Serie Table: Soporte para teléfono inalámbrico con diseño de walkie-talkie Bangbu oficial de Zenless Zone Zero[cite: 24]. Disponible en 2 versiones que varían únicamente en el color al mismo precio[cite: 24]. Incluye acabado de excelente calidad, estructura estable y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Table: Soporte para teléfono inalámbrico con diseño de walkie-talkie Bangbu oficial de Zenless Zone Zero. Disponible en 2 versiones que varían únicamente en el color al mismo precio. Incluye acabado de excelente calidad, estructura estable y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1050,
         name: 'Reloj Despertador Electrónico con Calendario - Serie Table',
         game: 'Zenless Zone Zero',
         price: 315.00,
@@ -1119,26 +1061,25 @@ const products = [
         gallery: [
             'img/ZZZ/Serie Table/bangboo_reloj_despertador_escritorio_duo.png'
         ],
-        desc: 'Serie Table: Reloj despertador electrónico con calendario oficial de Zenless Zone Zero[cite: 25]. Disponible en 2 colores (Gris y Naranja) al mismo precio[cite: 25]. Cuenta con pantalla digital, funciones de alarma y calendario, acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Table: Reloj despertador electrónico con calendario oficial de Zenless Zone Zero. Disponible en 2 colores (Gris y Naranja) al mismo precio. Cuenta con pantalla digital, funciones de alarma y calendario, acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1051,
         name: 'Almohada de Peluche Meow - Serie Wild Light',
         game: 'Zenless Zone Zero',
         price: 110.00,
         gallery: [
             'img/ZZZ/Peluches/bangboo_cojin_peluche_fluffy_blanco.png'
         ],
-        desc: 'Serie Wild Light: Almohada de peluche de Meow oficial de Zenless Zone Zero[cite: 26]. Modelo único (no hay más diseños diferentes)[cite: 26]. Confeccionada con textura suave y acolchada de alta calidad, acabados detallados y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Wild Light: Almohada de peluche de Meow oficial de Zenless Zone Zero. Modelo único (no hay más diseños diferentes). Confeccionada con textura suave y acolchada de alta calidad, acabados detallados y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Banda Sonora Original OST "HYPER COMMISSION" Vinilo',
         game: 'Zenless Zone Zero',
-        price: 720.00,
+        price: 360.00,
         variants: [
-            { name: 'Edición Limitada 4PL', price: 800.00 },
+            { name: 'Edición Estándar 2PL', price: 360.00 },
             { name: 'Edición Estándar 4PL', price: 720.00 },
-            { name: 'Edición Estándar 2PL', price: 360.00 }
+            { name: 'Edición Limitada 4PL', price: 800.00 }
         ],
         gallery: [
             'img/ZZZ/Serie Table/discosvinillo.png',
@@ -1147,17 +1088,15 @@ const products = [
         desc: 'Set coleccionable de la banda sonora original OST "HYPER COMMISSION" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Incluye discos de vinilo/CD con la música del juego, chaquetas ilustradas con arte exclusivo, caja contenedora de lujo, slipmat para tocadiscos y coleccionables conmemorativos. Producto oficial de edición especial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1052,
         name: 'Peluche BiggieAgents',
         game: 'Zenless Zone Zero',
         price: 280.00,
         gallery: [
             'img/ZZZ/Peluches/zzz_peluches_chimi_y_lycaon_o_personajes.png'
         ],
-        desc: 'Peluche oficial de la línea BiggieAgents de Zenless Zone Zero[cite: 20]. Todos los personajes de esta misma categoría y serie tienen el mismo precio[cite: 20]. Puedes elegir el personaje de tu preferencia (no es aleatorio)[cite: 20]. Confeccionado con materiales suaves de alta calidad, excelentes detalles y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche oficial de la línea BiggieAgents de Zenless Zone Zero. Todos los personajes de esta misma categoría y serie tienen el mismo precio. Puedes elegir el personaje de tu preferencia (no es aleatorio). Confeccionado con materiales suaves de alta calidad, excelentes detalles y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1043,
         name: 'Figura Nendoroid Von Lycaon',
         game: 'Zenless Zone Zero',
         price: 360.00,
@@ -1167,7 +1106,6 @@ const products = [
         desc: 'Figura coleccionable oficial del personaje Von Lycaon de Zenless Zone Zero. Esculpida en detalle con su atuendo de Victoria Housekeeping Co. y sosteniendo un pequeño Bangboo. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura y textura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1044,
         name: 'Figura Nendoroid Miyabi',
         game: 'Zenless Zone Zero',
         price: 360.00,
@@ -1177,7 +1115,6 @@ const products = [
         desc: 'Figura coleccionable oficial del personaje Hoshimi Miyabi de Zenless Zone Zero Esculpida en detalle con su atuendo característico de la Sección 6, katana desenvainada y acompañada de su espíritu llama. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1045,
         name: 'Figura Nendoroid Lighter',
         game: 'Zenless Zone Zero',
         price: 360.00,
@@ -1187,27 +1124,24 @@ const products = [
         desc: 'Figura coleccionable oficial del personaje Lighter de Zenless Zone Zero Esculpida minuciosamente con su atuendo característico de Sons of Calydon, incluyendo su chaqueta de cuero, parche y accesorios metálicos. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1046,
         name: 'Figura Nendoroid Sunna',
         game: 'Zenless Zone Zero',
         price: 360.00,
         gallery: [
             'img/ZZZ/Nendroid/sunnanen.png'
         ],
-        desc: 'Figura coleccionable oficial del personaje Nicole Demara en su versión idol de Zenless Zone Zero Esculpida en detalle con su atuendo temático de estilo mágico/idol, varita en forma de corazón y accesorios característicos. Fabricada en PVC/ABS de alta calidad con acabados vibrantes en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Figura coleccionable oficial del personaje Sunna en su versión idol de Zenless Zone Zero. Esculpida en detalle con su atuendo temático de estilo mágico/idol, varita en forma de corazón y accesorios característicos. Fabricada en PVC/ABS de alta calidad con acabados vibrantes en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1047,
         name: 'Figura Nendoroid Aria',
         game: 'Zenless Zone Zero',
         price: 360.00,
         gallery: [
             'img/ZZZ/Nendroid/arianen.png'
         ],
-        desc: 'Figura coleccionable oficial del personaje Chinatsu de Zenless Zone Zero. Esculpida en detalle con su atuendo de idol con tonos rosa y verde menta, peinado de coletas y pose dinámica. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Figura coleccionable oficial del personaje Aria de Zenless Zone Zero. Esculpida en detalle con su atuendo de idol con tonos rosa y verde menta, peinado de coletas y pose dinámica. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1048,
         name: 'Figura Nendoroid Wise',
         game: 'Zenless Zone Zero',
         price: 340.00,
@@ -1217,17 +1151,15 @@ const products = [
         desc: 'Figura coleccionable oficial del protagonista Wise (Phaethon) de Zenless Zone Zero. Esculpida minuciosamente con su atuendo urbano característico, chaqueta azul con detalles naranjas y zapatillas. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1049,
         name: 'Figura Nendoroid Belle',
         game: 'Zenless Zone Zero',
         price: 340.00,
         gallery: [
             'img/ZZZ/Nendroid/bellenen.png'
         ],
-        desc: 'Figura coleccionable oficial de la protagonista Belle (Phaethon) de Zenless Zone Zero. Esculpida minuciosamente con su atuendo urbano característico, chaqueta de tonos naranja y negro, guiñando un ojo en una pose dinámica y alegr. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Figura coleccionable oficial de la protagonista Belle (Phaethon) de Zenless Zone Zero. Esculpida minuciosamente con su atuendo urbano característico, chaqueta de tonos naranja y negro, guiñando un ojo en una pose dinámica y alegre. Fabricada en PVC/ABS de alta calidad con acabados finos en pintura. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1050,
         name: 'Figura Nendoroid Seth Lowell',
         game: 'Zenless Zone Zero',
         price: 360.00,
@@ -1252,7 +1184,7 @@ const products = [
         gallery: [
             'img/ZZZ/Escala/yanagi1.8escallimepie.png'
         ],
-        desc: 'Figura coleccionable altamente detallada oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse[cite: 17]. Fabricada en PVC y ABS de alta calidad con acabados de pintura precisos, recreando fielmente la vestimenta formal, accesorios como cartera, lentes y pase de identificación, sobre una base temática de parquet[cite: 17]. Producto oficial con empaque protector y caja de colección[cite: 17]. Tiempo estimado de importación: 2 a 3 meses[cite: 17].'
+        desc: 'Figura coleccionable altamente detallada oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse. Fabricada en PVC y ABS de alta calidad con acabados de pintura precisos, recreando fielmente la vestimenta formal, accesorios como cartera, lentes y pase de identificación, sobre una base temática de parquet. Producto oficial con empaque protector y caja de colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Figura de Colección Ellen 1/7',
@@ -1264,7 +1196,6 @@ const products = [
         desc: 'Figura a escala de alta gama e increíble nivel de detalle oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse en colaboración con Apex Innovation. Fabricada en PVC y ABS de máxima calidad, recrea con precisión el diseño característico de la maid con detalles en punta, accesorios metálicos, cadenas, traje dinámico y acabados de pintura prémium. Incluye base temática y empaque protector de colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 1042,
         name: 'Caja de Regalo Conmemorativa Astra Yao Stars of Lyra',
         game: 'Zenless Zone Zero',
         price: 145.00,
@@ -1280,7 +1211,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/stickeraod.png'
         ],
-        desc: 'Set de planchas de pegatinas / stickers troquelados con arte chibi de la unidad idol "Sugar Rush / Angels of Delusion" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Impresos en vinilo PVC resistente al agua con acabado brillante e ilustración de alta definición[cite: 18]. Incluye logotipos de la facción y expresiones variadas de los miembros, ideales para decorar laptops, cuadernos o dispositivos móviles[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Set de planchas de pegatinas / stickers troquelados con arte chibi de la unidad idol "Sugar Rush / Angels of Delusion" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Impresos en vinilo PVC resistente al agua con acabado brillante e ilustración de alta definición. Incluye logotipos de la facción y expresiones variadas de los miembros, ideales para decorar laptops, cuadernos o dispositivos móviles. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Abanico de Mano Uchiwa "Angels of Delusion"',
@@ -1289,7 +1220,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/avanicoaod.png'
         ],
-        desc: 'Abanico de mano tradicional estilo uchiwa con ilustración en arte chibi de la unidad idol "Sugar Rush / Angels of Delusion" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Fabricado en polímero flexible de alta durabilidad con mango ergonómico rígido impreso en tonos rosas y diseño temático[cite: 18]. Ideal para eventos, cosplay o uso diario en época de verano[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Abanico de mano tradicional estilo uchiwa con ilustración en arte chibi de la unidad idol "Sugar Rush / Angels of Delusion" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en polímero flexible de alta durabilidad con mango ergonómico rígido impreso en tonos rosas y diseño temático. Ideal para eventos, cosplay o uso diario en época de verano. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Llavero de Acrílico Chibi "Sugar Rush"',
@@ -1298,7 +1229,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/llaveroacrilicaod.png'
         ],
-        desc: 'Llavero colgante de acrílico con ilustración en estilo chibi de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Fabricado en acrílico transparente rígido con bordes suavizados e impresión HD de alta fidelidad por ambas caras[cite: 18]. Incluye cadena metálica de esferas para sujetar fácilmente en mochilas, bolsos o llaves[cite: 18]. Selección directa de modelo (no sorpresa)[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Llavero colgante de acrílico con ilustración en estilo chibi de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en acrílico transparente rígido con bordes suavizados e impresión HD de alta fidelidad por ambas caras. Incluye cadena metálica de esferas para sujetar fácilmente en mochilas, bolsos o llaves. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Soporte Acrílico Chibi en Forma de Corazón "Sugar Rush"',
@@ -1307,7 +1238,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/acrilicchibiaod.png'
         ],
-        desc: 'Soporte acrílico (standee) coleccionable con ilustración estilo chibi sobre fondo en forma de corazón de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Fabricado en acrílico transparente de alto grosor con impresión HD de gran definición y base personalizada en tonos rosa y menta[cite: 18]. Selección directa de modelo (no sorpresa)[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Soporte acrílico (standee) coleccionable con ilustración estilo chibi sobre fondo en forma de corazón de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en acrílico transparente de alto grosor con impresión HD de gran definición y base personalizada en tonos rosa y menta. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Soporte Acrílico de Personaje "Angels of Delusion"',
@@ -1316,7 +1247,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/acrilicaod.png'
         ],
-        desc: 'Soporte acrílico (standee) coleccionable de personaje con arte oficial de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Fabricado en acrílico transparente de alto grosor con impresión HD de gran resolución, incluye base temática en forma de corazón y placa con el nombre del personaje[cite: 18]. Selección directa de modelo (no sorpresa)[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Soporte acrílico (standee) coleccionable de personaje con arte oficial de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en acrílico transparente de alto grosor con impresión HD de gran resolución, incluye base temática en forma de corazón y placa con el nombre del personaje. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Insignia de Hojalata Chibi "Sugar Rush"',
@@ -1325,7 +1256,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/pinaod.png'
         ],
-        desc: 'Insignia / pin metálico coleccionable de hojalata con ilustración chibi oficial de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Fabricado en hojalata de alta resistencia con acabado protector brillante e impresión HD de colores vivos[cite: 18]. Incluye broche de seguridad en la parte posterior[cite: 18]. Selección directa de modelo (no sorpresa)[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Insignia / pin metálico coleccionable de hojalata con ilustración chibi oficial de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en hojalata de alta resistencia con acabado protector brillante e impresión HD de colores vivos. Incluye broche de seguridad en la parte posterior. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Colgante de Felpa "Angels of Delusion"',
@@ -1334,7 +1265,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/colgantepelaod.png'
         ],
-        desc: 'Colgante de felpa / llavero suave con el emblema de la unidad idol "Sugar Rush / Angels of Delusion" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse[cite: 18]. Fabricado en tejido de felpa ultrasuave con bordados de alta precisión, detalles en relieve y cinta rosada con mosquetón circular[cite: 18]. Ideal para colgar en mochilas, bolsos o llaves[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Colgante de felpa / llavero suave con el emblema de la unidad idol "Sugar Rush / Angels of Delusion" oficial de Zenless Zone Zero, producido por miHoYo / HoYoverse. Fabricado en tejido de felpa ultrasuave con bordados de alta precisión, detalles en relieve y cinta rosada con mosquetón circular. Ideal para colgar en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Barra Luminosa LED Concert Lightstick "Sugar Rush"',
@@ -1343,16 +1274,16 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/barraluminosaaod.png'
         ],
-        desc: 'Barra luminosa LED oficial para conciertos de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse[cite: 18]. Diseñada en acrílico translúcido con estampados en estilo chibi de los miembros del grupo, mango ergonómico blanco y correa rosa decorativa[cite: 18]. Incluye modos de iluminación LED intercambiables e integrados[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Barra luminosa LED oficial para conciertos de la unidad idol "Sugar Rush" oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse. Diseñada en acrílico translúcido con estampados en estilo chibi de los miembros del grupo, mango ergonómico blanco y correa rosa decorativa. Incluye modos de iluminación LED intercambiables e integrados. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Poster Conmemorativa de Arte "Sugar Rush"',
+        name: 'Poster Conmemorativo de Arte "Sugar Rush"',
         game: 'Zenless Zone Zero',
         price: 30.00,
         gallery: [
             'img/ZZZ/Angelofdelusion/posteraod.png'
         ],
-        desc: 'Lámina artística coleccionable (shikishi) con ilustración oficial de la unidad idol "Sugar Rush" en colores pastel y fondo temático oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse[cite: 18]. Confeccionada en cartón rígido de gran grosor con bordes dorados/metalizados e impresión HD de alta fidelidad[cite: 18]. Ideal para exhibir en escritorio o estantería[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Lámina artística coleccionable (shikishi) con ilustración oficial de la unidad idol "Sugar Rush" en colores pastel y fondo temático oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse. Confeccionada en cartón rígido de gran grosor con bordes dorados/metalizados e impresión HD de alta fidelidad. Ideal para exhibir en escritorio o estantería. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Camiseta "Angels of Delusion"',
@@ -1361,7 +1292,7 @@ const products = [
         gallery: [
             'img/ZZZ/Angelofdelusion/camisetaaod.png'
         ],
-        desc: 'Camiseta de corte oversize con estampado frontal de la unidad idol "Sugar Rush" e insertos de paneles laterales en contraste oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse[cite: 18]. Confeccionada en algodón de alto gramaje, suave, fresco y de excelente durabilidad. Incluye detalles estampados en mangas y dobladillo con la estética característica del juego[cite: 18]. Producto oficial con empaque protector[cite: 18]. Tiempo estimado de importación: 2 a 3 meses[cite: 18].'
+        desc: 'Camiseta de corte oversize con estampado frontal de la unidad idol "Sugar Rush" e insertos de paneles laterales en contraste oficial de Zenless Zone Zero, producida por miHoYo / HoYoverse. Confeccionada en algodón de alto gramaje, suave, fresco y de excelente durabilidad. Incluye detalles estampados en mangas y dobladillo con la estética característica del juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Toalla "Sugar Rush"',
@@ -1424,7 +1355,6 @@ const products = [
     /* ------------------------------------------------------------------- ArkEnd2000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- ArkEnd2000 ------------------------------------------------------------------------------------------------ */
     {
-        id: 2019,
         name: 'Artbook Conmemorativo / Art Collection Vol.1',
         game: 'Arknights Endfield',
         price: 160.00,
@@ -1457,7 +1387,6 @@ const products = [
         desc: 'Figuras coleccionables oficiales en formato chibi de la serie ChatChat de Arknights: Endfield, producidas en colaboración oficial con Hypergryph. Fabricadas en PVC y ABS de alta calidad con acabados prémium, presentan a las operadoras Gilberta y Levatián en posturas dinámicas y expresivas compartiendo un refrigerio, incluyendo accesorios a escala como mesa de centro, sándwich, bandeja y bebidas. Disponibles de manera individual por personaje o en un conveniente combo completo con ambas figuras. Producto oficial con licencia de Hypergryph. Una pieza decorativa encantadora y llena de personalidad para cualquier vitrina o escritorio. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2081,
         name: 'Figura a Escala 1/7 "Zhuang Fangyi"',
         game: 'Arknights Endfield',
         price: 1400.00,
@@ -1476,7 +1405,6 @@ const products = [
         desc: 'Figura coleccionable oficial de la línea Gift+ conmemorativa del Hypergryph Festival para Arknights: Endfield, fabricada por Myethos bajo supervisión directa de Hypergryph. Presenta a la supervisora Perlica en su edición especial «Cita Soleada» (Sunny Day Invitation Ver.), vistiendo un conjunto veraniego y moderno compuesto por chaqueta translúcida amarilla, falda plisada blanca con cinturón táctico de Endfield Industries y accesorios detallados. Elaborada en PVC y ABS de alta calidad con acabados prémium, suave dinamismo en su cabellera ceniza y orejas felinas, y pintura de alta definición. Producto oficial con licencia de Hypergryph. Imprescindible para seguidores del universo de Talos-II y coleccionistas exigentes. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2080,
         name: 'Peluche Coleccionable Chibi Banpresto Serie Endfield Vol 2',
         game: 'Arknights Endfield',
         price: 78.00,
@@ -1528,7 +1456,7 @@ const products = [
         gallery: [
             'img/ArkEnd/Gran Muralla/img_1793853040.png'
         ],
-        desc: 'Colgante de madera coleccionable oficial de Arknights Endfield perteneciente a la serie conmemorativa de la colaboración con la Gran Muralla (Badaling), producido oficialmente por Hypergryph[cite: 20]. Elaborado sobre una placa de madera natural pulida de alta calidad con bordes suaves, presenta una impresión nítida a todo color en estilo chibi de los operadores ataviados con vestimentas tradicionales orientales[cite: 20]. Cada colgante se complementa con un cordón de sujeción superior en tonos a juego, cuentas ornamentales intermedias y una elegante borla textil en la parte inferior de inspiración artesanal clásica[cite: 20]. Un accesorio distintivo y lleno de detalles, ideal para decorar mochilas, bolsos, llaves o incorporar a paneles y vitrinas de exhibición[cite: 20]. Producto oficial con licencia de Hypergryph[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Colgante de madera coleccionable oficial de Arknights Endfield perteneciente a la serie conmemorativa de la colaboración con la Gran Muralla (Badaling), producido oficialmente por Hypergryph. Elaborado sobre una placa de madera natural pulida de alta calidad con bordes suaves, presenta una impresión nítida a todo color en estilo chibi de los operadores ataviados con vestimentas tradicionales orientales. Cada colgante se complementa con un cordón de sujeción superior en tonos a juego, cuentas ornamentales intermedias y una elegante borla textil en la parte inferior de inspiración artesanal clásica. Un accesorio distintivo y lleno de detalles, ideal para decorar mochilas, bolsos, llaves o incorporar a paneles y vitrinas de exhibición. Producto oficial con licencia de Hypergryph. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Set de Pegatinas Emoticonos Colaboración Gran Muralla',
@@ -1555,7 +1483,7 @@ const products = [
         gallery: [
             'img/ArkEnd/Gran Muralla/img_1793853053.png'
         ],
-        desc: 'Mousepad de escritorio extragrande coleccionable oficial de Arknights Endfield perteneciente a la serie conmemorativa de la colaboración con la Gran Muralla (Badaling), producido oficialmente por Hypergryph[cite: 21]. Confeccionado con una superficie textil microtexturizada de alta densidad que proporciona un deslizamiento suave, rápido y preciso para cualquier tipo de sensor de ratón, complementada con una base de caucho natural antideslizante y bordes reforzados con costura perimetral antideshilache de alta durabilidad[cite: 21]. Exhibe una hermosa y amplia ilustración panorámica en alta definición con los operadores luciendo atuendos de inspiración tradicional oriental frente al majestuoso paisaje de la Gran Muralla[cite: 21]. Ideal para renovar y dar comodidad a escritorios de trabajo, estudio o estaciones de juego con un toque distinguido de Talos-II. Producto oficial con licencia de Hypergryph[cite: 21]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Mousepad de escritorio extragrande coleccionable oficial de Arknights Endfield perteneciente a la serie conmemorativa de la colaboración con la Gran Muralla (Badaling), producido oficialmente por Hypergryph. Confeccionado con una superficie textil microtexturizada de alta densidad que proporciona un deslizamiento suave, rápido y preciso para cualquier tipo de sensor de ratón, complementada con una base de caucho natural antideslizante y bordes reforzados con costura perimetral antideshilache de alta durabilidad. Exhibe una hermosa y amplia ilustración panorámica en alta definición con los operadores luciendo atuendos de inspiración tradicional oriental frente al majestuoso paisaje de la Gran Muralla. Ideal para renovar y dar comodidad a escritorios de trabajo, estudio o estaciones de juego con un toque distinguido de Talos-II. Producto oficial con licencia de Hypergryph. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Manta con Capucha Colaboración Gran Muralla',
@@ -1564,7 +1492,7 @@ const products = [
         gallery: [
             'img/ArkEnd/Gran Muralla/img_1793853057.png'
         ],
-        desc: 'Manta tipo capa con capucha coleccionable oficial de Arknights Endfield perteneciente a la serie conmemorativa de la colaboración con la Gran Muralla (Badaling), producida oficialmente por Hypergryph[cite: 21]. Confeccionada en tejido de felpa ultrasuave y cálida de alto gramaje, ofrece una textura sumamente confortable y envolvente, ideal para momentos de descanso, estudio o juego[cite: 21]. Su diseño presenta un elegante esquema de color crema y dorado con bordes ornamentados de estilo tradicional, incorporando una amplia capucha protectora, broches de ajuste frontal y un simpático gráfico conmemorativo del Administrador en la parte posterior junto a elementos paisajísticos de la Gran Muralla[cite: 21]. Una prenda acogedora, práctica y llena de personalidad para los seguidores de Talos-II[cite: 21]. Producto oficial con licencia de Hypergryph[cite: 21]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Manta tipo capa con capucha coleccionable oficial de Arknights Endfield perteneciente a la serie conmemorativa de la colaboración con la Gran Muralla (Badaling), producida oficialmente por Hypergryph. Confeccionada en tejido de felpa ultrasuave y cálida de alto gramaje, ofrece una textura sumamente confortable y envolvente, ideal para momentos de descanso, estudio o juego. Su diseño presenta un elegante esquema de color crema y dorado con bordes ornamentados de estilo tradicional, incorporando una amplia capucha protectora, broches de ajuste frontal y un simpático gráfico conmemorativo del Administrador en la parte posterior junto a elementos paisajísticos de la Gran Muralla. Una prenda acogedora, práctica y llena de personalidad para los seguidores de Talos-II. Producto oficial con licencia de Hypergryph. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Peluche con Bolsa Castillo Colaboración Gran Muralla',
@@ -1573,7 +1501,7 @@ const products = [
         gallery: [
             'img/ArkEnd/Gran Muralla/img_1793853061.png'
         ],
-        desc: 'Peluche coleccionable oficial de Arknights Endfield tipo dango pertenecientes a la colaboración con la Gran Muralla (Badaling), producido por Hypergryph[cite: 21]. Confeccionado en felpa suave al tacto con bordados de alta precisión en expresiones y detalles faciales, incluye un soporte textil con diseño de torre almenada de la muralla y parches intercambiables de tela para personalizar la base[cite: 21]. Una pieza tierna y decorativa ideal para escritorios, repisas o colecciones personales. Producto oficial de Hypergryph[cite: 21]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche coleccionable oficial de Arknights Endfield tipo dango pertenecientes a la colaboración con la Gran Muralla (Badaling), producido por Hypergryph. Confeccionado en felpa suave al tacto con bordados de alta precisión en expresiones y detalles faciales, incluye un soporte textil con diseño de torre almenada de la muralla y parches intercambiables de tela para personalizar la base. Una pieza tierna y decorativa ideal para escritorios, repisas o colecciones personales. Producto oficial de Hypergryph. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Caja de Regalo Conmemorativa Colaboración Gran Muralla',
@@ -1585,17 +1513,15 @@ const products = [
         desc: 'Caja de regalo conmemorativa de edición especial de Arknights Endfield perteneciente a la colaboración oficial con la Gran Muralla (Badaling), producida oficialmente por Hypergryph. Este conjunto de colección de alta gama incluye una distinguida selección de artículos temáticos inspirados en la travesía histórica y el paso fronterizo: un pasaporte ceremonial encuadernado de estilo tradicional, una medalla conmemorativa de aleación metálica con relieves arquitectónicos en acabado dorado, láminas de arte panorámicas en alta resolución, un set de marcapáginas con retratos de operadores en trajes orientales clásicos y un rollo de cinta decorativa washi tape con divertidos diseños en estilo chibi. Todo resguardado en un estuche rígido de colección con motivos dorados. Una pieza imprescindible para los seguidores de Talos-II. Producto oficial con licencia de Hypergryph. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2079,
         name: 'Stand de Acrilico de Personaje - Serie Personaje Acrilico Vol.5',
         game: 'Arknights Endfield',
         price: 80.00,
         gallery: [
             'img/ArkEnd/Acrilico/acrilicsiagent.png'
         ],
-        desc: 'Soporte acrílico (standee) de personaje en gran formato con arte oficial en alta definición de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 19]. Fabricado en acrílico transparente de alto grosor con impresión HD de gran detalle, incluye base ensamblable temática y elementos decorativos de interfaz[cite: 19]. Selección directa de modelo (no sorpresa)[cite: 19]. Producto oficial con empaque protector[cite: 19]. Tiempo estimado de importación: 2 a 3 meses[cite: 19].'
+        desc: 'Soporte acrílico (standee) de personaje en gran formato con arte oficial en alta definición de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricado en acrílico transparente de alto grosor con impresión HD de gran detalle, incluye base ensamblable temática y elementos decorativos de interfaz. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2078,
         name: 'Set de Postales "Snapshot 5.0"',
         game: 'Arknights Endfield',
         price: 40.00,
@@ -1605,8 +1531,7 @@ const products = [
         desc: 'Set de postales y láminas de arte conmemorativas "Onboarding Snapshot 5.0" con ilustraciones de operadores oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Impresas sobre cartulina gruesa de alta calidad con acabados holográficos/metalizados y detalles de interfaz del juego. Incluye lámina principal de gran formato y set de postales individuales. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2077,
-        name: 'Caja Ciega colgante de Acrilico Vol 5',
+        name: 'Caja Ciega colgante de Acrilico Vol 4',
         game: 'Arknights Endfield',
         price: 38.00,
         variants: [
@@ -1619,27 +1544,24 @@ const products = [
         desc: 'Llavero colgante de acrílico rectángular estilo pase de acceso de operador "Whitelist Pass 4.0" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico de alta densidad con impresión HD vibrante, incluye argolla metálica y cinta de silicona decorativa amarilla. Disponible en formato individual o en pack de 5 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2076,
         name: 'Insignia Triangular de Acrílico con Clip Operador Vol. 5',
         game: 'Arknights Endfield',
         price: 30.00,
         gallery: [
             'img/ArkEnd/Insignia/insgniasiagent.png'
         ],
-        desc: 'Insignia metálica de formato triangular estilo pase de acceso de operador con clip superior oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 19]. Fabricada en aleación metálica con acabado plateado brillante e impresión HD de alta definición[cite: 19]. Incluye correa amarilla con clip metálico para enganchar en ropa, mochilas o estuches[cite: 19]. Selección directa de modelo (no sorpresa)[cite: 19]. Producto oficial con empaque protector[cite: 19]. Tiempo estimado de importación: 2 a 3 meses[cite: 19].'
+        desc: 'Insignia metálica de formato triangular estilo pase de acceso de operador con clip superior oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricada en aleación metálica con acabado plateado brillante e impresión HD de alta definición. Incluye correa amarilla con clip metálico para enganchar en ropa, mochilas o estuches. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2075,
         name: 'Paquete de Stickers "Pouting"',
         game: 'Arknights Endfield',
         price: 24.00,
         gallery: [
             'img/ArkEnd/Version 1.6/stickersianget.png'
         ],
-        desc: 'Paquete de pegatinas / stickers coleccionables en estilo chibi "Pouting" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 19]. Impresos en papel fotográfico adhesivo de alta resistencia con acabado protector brillante/mate, impermeables y duraderos[cite: 19]. Ideales para decorar notebooks, laptops, smartphones o agendas[cite: 19]. Producto oficial con empaque protector[cite: 19]. Tiempo estimado de importación: 2 a 3 meses[cite: 19].'
+        desc: 'Paquete de pegatinas / stickers coleccionables en estilo chibi "Pouting" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Impresos en papel fotográfico adhesivo de alta resistencia con acabado protector brillante/mate, impermeables y duraderos. Ideales para decorar notebooks, laptops, smartphones o agendas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2074,
         name: 'Sujetalibros de Acrílico con Fondo de Pergamino',
         game: 'Arknights Endfield',
         price: 85.00,
@@ -1649,7 +1571,6 @@ const products = [
         desc: 'Set de sujetalibros / soporte acrílico para estantería con diseño de pergamino curvo y figura independiente en alta definición oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico rígido de alta densidad con acabados de gran transparencia e impresión HD, diseñado para organizar libros, tomos o cuadernos mientras exhibe la figura. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2073,
         name: 'Soporte Acrílico con Fondo Escénico y Garabatos',
         game: 'Arknights Endfield',
         price: 86.00,
@@ -1659,7 +1580,6 @@ const products = [
         desc: 'Soporte acrílico (standee) coleccionable con fondo de pergamino escénico y múltiples piezas intercalables de personajes en estilo artístico HD y garabatos cómicos oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico transparente de alto grosor con capas de ensamblaje en base para crear un efecto tridimensional. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2072,
         name: 'Tapiz Wall Scroll de Tela',
         game: 'Arknights Endfield',
         price: 75.00,
@@ -1669,7 +1589,6 @@ const products = [
         desc: 'Tapiz decorativo de pared en formato Wall Scroll con ilustración artística oficial en alta definición de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Impreso sobre tela de poliéster de textura suave y gran durabilidad, incluye varillas de soporte superior e inferior con cordón listo para colgar. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2071,
         name: 'Llavero de Acrílico Triple Multicapa',
         game: 'Arknights Endfield',
         price: 42.00,
@@ -1679,7 +1598,6 @@ const products = [
         desc: 'Llavero colgante de acrílico articulado en tres secciones con mosquetón metálico e ilustración chibi HD oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricado en acrílico de alta claridad y gran grosor con bordes pulidos y enganches metálicos resistentes. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2070,
         name: 'Correa / Lanyard Multiuso para Accesorios',
         game: 'Arknights Endfield',
         price: 55.00,
@@ -1689,7 +1607,6 @@ const products = [
         desc: 'Correa y lanyard multifuncional ajustable para teléfono celular y accesorios con charms decorativos oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricado en cordón trenzado de alta resistencia con mosquetones metálicos, pestañas universales para funda de smartphone y charms intercambiables en acrílico e hule con ilustraciones en HD. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2069,
         name: 'Tapiz de Pared Colgante de Tela "All Things Inside"',
         game: 'Arknights Endfield',
         price: 100.00,
@@ -1699,7 +1616,6 @@ const products = [
         desc: 'Tapiz de pared colgante y organizador de tela con múltiples bolsillos transparentes oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en lona técnica duradera de color amarillo vibrante con soporte de varillas y cordón para colgar, diseñado para exhibir e integrar insignias, pines, cartas, postales o pequeños accesorios de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2068,
         name: 'Soporte Acrílico "Under the Flowers and Moon"',
         game: 'Arknights Endfield',
         price: 54.00,
@@ -1709,17 +1625,15 @@ const products = [
         desc: 'Soporte acrílico (standee) coleccionable con diorama multicapa y temática conmemorativa del Festival de Medio Otoño oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico de alta transparencia y grosor superior con impresión HD que incluye base grabada y piezas ensamblables. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2067,
         name: 'Silla Plegable Portátil de Camping',
         game: 'Arknights Endfield',
         price: 90.00,
         gallery: [
             'img/ArkEnd/Version 1.6/taburete.png'
         ],
-        desc: 'Silla / piso plegable portátil para camping y exteriores con ilustración en alta definición oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 19]. Estructura metálica ligera y ultra resistente de fácil plegado, con asiento de lona técnica acolchada de alta densidad[cite: 19]. Compacto y fácil de transportar en mochila[cite: 19]. Producto oficial con empaque protector[cite: 19]. Tiempo estimado de importación: 2 a 3 meses[cite: 19].'
+        desc: 'Silla / piso plegable portátil para camping y exteriores con ilustración en alta definición oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Estructura metálica ligera y ultra resistente de fácil plegado, con asiento de lona técnica acolchada de alta densidad. Compacto y fácil de transportar en mochila. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2066,
         name: 'Set de Reglas Metálicas de Medición de Precisión',
         game: 'Arknights Endfield',
         price: 105.00,
@@ -1729,7 +1643,6 @@ const products = [
         desc: 'Set de instrumentos de medición métrica de precisión fabricados en aleación de aluminio resistente con acabado en negro mate oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Incluye regla recta con mango ergonómico, escuadra de 45° con transportador integrado y cartabón de 60°, todos con grabado láser resistente al desgaste e iconografía técnica del juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2065,
         name: 'Set de Tapetes de Corte Autorreparables',
         game: 'Arknights Endfield',
         price: 90.00,
@@ -1739,7 +1652,6 @@ const products = [
         desc: 'Set de tapetes de corte autorreparables para modelismo y papelería con esquemáticos industriales y cuadrícula métrica técnica oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricado en PVC multicapa de alta densidad que protege la mesa y prolonga la vida útil de las cuchillas. Incluye dos diseños temáticos con impresión HD y guías de medición. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2064,
         name: 'Set de Mousepad Ergonomico con Reposamuñecas y Reposamuñecas para Teclado',
         game: 'Arknights Endfield',
         price: 105.00,
@@ -1749,7 +1661,6 @@ const products = [
         desc: 'Set ergonómico de mousepad y reposamuñecas para teclado con diseño técnico de interfaz e iconografía "Jigranite Project" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Incluye un mousepad ergonómico con almohadilla de gel/espuma viscoelástica para soporte de muñeca y un reposamuñecas alargado para teclado. Superficie de tela de alta precisión, impresión HD y base de goma antideslizante. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2063,
         name: 'Mochila / Bolso Multifuncional para Laptop',
         game: 'Arknights Endfield',
         price: 260.00,
@@ -1759,18 +1670,16 @@ const products = [
         desc: 'Mochila y bolso multifuncional de transporte para laptop con diseño de la Academia de Ciencias de Hongshan oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en lona técnica resistente al agua y al desgaste, con compartimento acolchado para laptop, panel transparente/malla frontal para personalización estilo ita-bag, tarjetero/pase de identificación desmontable y múltiples bolsillos organizadores. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2062,
         name: 'Set Deluxe Coleccionable de Papelería y Accesorios Si',
         game: 'Arknights Endfield',
         price: 180.00,
         gallery: [
             'img/ArkEnd/Version 1.6/packsi.png'
         ],
-        desc: 'Caja de colección con set completo de papelería y accesorios temáticos de Si / Qi-Ver. oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 20]. Incluye soporte de acrílico (standee)[cite: 20], borla ornamental/colgante tradicional[cite: 20], botellita/recipiente decorativo[cite: 20], tarjetas/placas coleccionables e ilustraciones en HD[cite: 20]. Presentado en caja de lujo con diseño temático de colección[cite: 20]. Producto oficial con empaque protector[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Caja de colección con set completo de papelería y accesorios temáticos de Si / Qi-Ver. oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Incluye soporte de acrílico (standee), borla ornamental/colgante tradicional, botellita/recipiente decorativo, tarjetas/placas coleccionables e ilustraciones en HD. Presentado en caja de lujo con diseño temático de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2061,
-        name: 'Set Deluxe Coleccionable de Papelería y Accesorios Agent Flow',
+        name: 'Set Deluxe Coleccionable de Papelería y Accesorios Argent Flow',
         game: 'Arknights Endfield',
         price: 180.00,
         gallery: [
@@ -1779,17 +1688,15 @@ const products = [
         desc: 'Caja de colección con set completo de papelería y accesorios temáticos de Akemi / Minghe oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Incluye soporte de acrílico (standee), pase de participación/acreditación, placa conmemorativa, tarjeta metálica/plástica, insignias con acabados especiales y láminas coleccionables impresas en alta definición. Presentado en caja de lujo con diseño temático de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2060,
         name: 'Colgante de Peluche OrbiPom Mini Si',
         game: 'Arknights Endfield',
         price: 43.00,
         gallery: [
             'img/ArkEnd/Peluche lung/si.png'
         ],
-        desc: 'Colgante de peluche en formato mini de la mascota OrbiPom versión Qi / Qi-Ver. oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 20]. Confeccionado en felpa suave de alta densidad con detalles bordados de alta precisión y cadena de esferas metálicas para enganchar fácilmente en mochilas, bolsos o llaves[cite: 20]. Producto oficial con empaque protector[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Colgante de peluche en formato mini de la mascota OrbiPom versión Qi / Qi-Ver. oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con detalles bordados de alta precisión y cadena de esferas metálicas para enganchar fácilmente en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2059,
         name: 'Peluche OrbiPom Si',
         game: 'Arknights Endfield',
         price: 68.00,
@@ -1799,8 +1706,7 @@ const products = [
         desc: 'Peluche coleccionable de la mascota OrbiPom versión Qi / Qi-Ver. oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y accesorios textiles característicos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2058,
-        name: 'Colgante de Peluche OrbiPom Mini Agent flow',
+        name: 'Colgante de Peluche OrbiPom Mini Argent Flow',
         game: 'Arknights Endfield',
         price: 43.00,
         gallery: [
@@ -1809,17 +1715,15 @@ const products = [
         desc: 'Colgante de peluche en formato mini de la mascota OrbiPom versión Akemi / Minghe oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con detalles bordados de alta precisión y cadena de esferas metálicas para enganchar fácilmente en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2057,
-        name: 'Peluche OrbiPom Agent flow',
+        name: 'Peluche OrbiPom Argent Flow',
         game: 'Arknights Endfield',
         price: 68.00,
         gallery: [
             'img/ArkEnd/Peluche lung/orbeagent.png'
         ],
-        desc: 'Peluche coleccionable de la mascota OrbiPom versión Akemi / Minghe oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 19]. Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y elementos decorativos característicos[cite: 19]. Producto oficial con empaque protector[cite: 19]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche coleccionable de la mascota OrbiPom versión Akemi / Minghe oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y elementos decorativos característicos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2056,
         name: 'Colgante de Peluche Estilo Dibujo a Mano',
         game: 'Arknights Endfield',
         price: 50.00,
@@ -1829,7 +1733,6 @@ const products = [
         desc: 'Colgante de peluche coleccionable con diseño estilo garabato / dibujo a mano cómico oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave con detalles bordados de trazos simplificados y cadena de esferas metálicas para enganchar fácilmente en bolsos, mochilas o llaves. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2055,
         name: 'Colgante de Peluche Plano Chibi',
         game: 'Arknights Endfield',
         price: 82.00,
@@ -1839,17 +1742,15 @@ const products = [
         desc: 'Colgante de peluche en formato plano con diseño chibi coleccionable oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados de gran precisión en rostro y vestimenta, además de cordón de sujeción integrado para mochilas o bolsos. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2054,
         name: 'Álbum Binder Coleccionador de Cartas y Postales',
         game: 'Arknights Endfield',
         price: 62.00,
         gallery: [
             'img/ArkEnd/Version 1.6/libroalmacenamiento.png'
         ],
-        desc: 'Álbum organizador y coleccionador Binder de tapas rígidas con banda elástica de cierre oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Diseñado para guardar y proteger cartas, postales, insigneas o boletos coleccionables, con portada temática ilustrada en HD con acabado mate y hojas transparentes de alta claridad sin ácidos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Álbum organizador y coleccionador Binder de tapas rígidas con banda elástica de cierre oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Diseñado para guardar y proteger cartas, postales, insignias o boletos coleccionables, con portada temática ilustrada en HD con acabado mate y hojas transparentes de alta claridad sin ácidos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2053,
         name: 'Paño de Limpieza Multiuso',
         game: 'Arknights Endfield',
         price: 50.00,
@@ -1859,7 +1760,6 @@ const products = [
         desc: 'Paño de limpieza multifuncional autoadhesivo de microfibra coleccionable oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Diseñado con microfibra de alta densidad suave al tacto e ilustraciones chibi vibrantes en HD, ideal para limpiar pantallas, lentes y dispositivos móviles, reutilizable y lavable. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2052,
         name: 'Colgante de Acrílico Interactivo Estilo Consola Portátil "Shaker"',
         game: 'Arknights Endfield',
         price: 54.00,
@@ -1869,7 +1769,7 @@ const products = [
         desc: 'Colgante de acrílico interactivo estilo consola portátil de la serie "Shaker" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico multicapa sellado que contiene mini piezas sueltas de acrílico con ilustraciones chibi de las mascotas OrbiPom que se mueven al agitarlo. Incluye mosquetón y correa de sujeción. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Insignia Triangular de Acrílico con Clip Operador Vol. 5',
+        name: 'Insignia Triangular de Acrílico con Clip Operador Vol. 3',
         game: 'Arknights Endfield',
         price: 30.00,
         gallery: [
@@ -1931,7 +1831,7 @@ const products = [
         desc: 'Figura coleccionable oficial en acrílico de Arknights Endfield, producida en colaboración oficial con Hypergryph. Fabricada en acrílico transparente de alta densidad con corte láser de gran precisión e impresión a todo color de máxima nitidez, que retrata a los operadores en posturas dinámicas de combate rodeados de espectaculares efectos visuales y fondos con diagramas técnicos. Cuenta con una base rectangular ensamblable con el logotipo oficial de Endfield en llamativo color amarillo. Ideal para lucir en repisas, escritorios de trabajo o vitrinas de exhibición. Producto oficial con licencia de Hypergryph. Una pieza de colección indispensable para seguidores del título. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Paquete de Stikers "Espera un Momento"',
+        name: 'Paquete de Stickers "Espera un Momento"',
         game: 'Arknights Endfield',
         price: 24.00,
         gallery: [
@@ -2066,7 +1966,6 @@ const products = [
         desc: 'Placa artística conmemorativa oficial de Arknights Endfield protagonizada por la operadora Zhuang Fangyi, producida en colaboración oficial con Hypergryph. Elaborada con lámina rígida de alta densidad y doble efecto holográfico brillante que refleja destellos irisados según el ángulo de la luz, complementada con bordes metálicos reforzados en acabado dorado. Muestra una ilustración detallada a todo color de la operadora en su atuendo característico junto al logotipo oficial del juego. Una pieza de colección distinguida para exhibir en escritorios, repisas o vitrinas. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2050,
         name: 'Camiseta Industrial "Regulation Safety"',
         game: 'Arknights Endfield',
         price: 154.00,
@@ -2076,7 +1975,6 @@ const products = [
         desc: 'Camiseta / polo de corte holgado estilo urbano inspirado en las normas de protección e inspección industrial con casco de seguridad oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en algodón de alto gramaje con gráfico posterior impreso en alta definición del casco protector y texto reglamentario, más detalle icónico en el pecho. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2051,
         name: 'Camiseta Turística "Clear Waters and Green Mountains"',
         game: 'Arknights Endfield',
         price: 154.00,
@@ -2086,7 +1984,6 @@ const products = [
         desc: 'Camiseta / polo de corte holgado estilo urbano de color blanco inspirado en la campaña turística conmemorativa de Hongshan de Endfield Industries oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en algodón de alto gramaje con estampado gráfico de alta durabilidad en tonos verdes y tipografía técnica en la espalda, más parche temático en el pecho. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2041,
         name: 'Peluche OrbiPom Endministrador',
         game: 'Arknights Endfield',
         price: 68.00,
@@ -2096,7 +1993,6 @@ const products = [
         desc: 'Peluche coleccionable de la mascota OrbiPom versión Administrador oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y apliques textiles decorativos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2042,
         name: 'Peluche OrbiPom Tangtang',
         game: 'Arknights Endfield',
         price: 68.00,
@@ -2106,17 +2002,15 @@ const products = [
         desc: 'Peluche coleccionable de la mascota OrbiPom versión Tangtang oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y elementos decorativos característicos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2043,
         name: 'Peluche OrbiPom Rossi',
         game: 'Arknights Endfield',
         price: 68.00,
         gallery: [
             'img/ArkEnd/Peluche lung/Orbumrossi.png'
         ],
-        desc: 'Peluche coleccionable de la mascota OrbiPom versión Rossi oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 19]. Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y elementos decorativos característicos[cite: 19]. Producto oficial con empaque protector[cite: 19]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche coleccionable de la mascota OrbiPom versión Rossi oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y elementos decorativos característicos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2044,
         name: 'Peluche OrbiPom Laevatain',
         game: 'Arknights Endfield',
         price: 68.00,
@@ -2126,7 +2020,6 @@ const products = [
         desc: 'Peluche coleccionable de la mascota OrbiPom versión Laevatain oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con bordados detallados de expresiones faciales y elementos decorativos característicos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2045,
         name: 'Colgante de Peluche TangTang, Rossi y Lavetain',
         game: 'Arknights Endfield',
         price: 43.00,
@@ -2136,7 +2029,6 @@ const products = [
         desc: 'Colgante de peluche en formato mini de la mascota OrbiPom oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con detalles bordados de alta precisión y cadena de esferas metálicas para enganchar fácilmente en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2046,
         name: 'Colgante de Peluche Perlica y Chen',
         game: 'Arknights Endfield',
         price: 43.00,
@@ -2146,7 +2038,6 @@ const products = [
         desc: 'Colgante de peluche en formato mini de la mascota OrbiPom Serie oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta densidad con detalles bordados de alta precisión y cadena de esferas metálicas para enganchar fácilmente en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2039,
         name: 'Colgante de Acrílico Pase de Endministrador 2ª Edición',
         game: 'Arknights Endfield',
         price: 40.00,
@@ -2156,7 +2047,6 @@ const products = [
         desc: 'Colgante de acrílico coleccionable con diseño de pase de acceso de Administrador Vol. 2 oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico transparente de alta densidad con impresión HD de gran definición, herrajes de sujeción con argolla metálica y cinta temática. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2040,
         name: 'Colgante de Acrílico Pase de Administrador Edición Beta',
         game: 'Arknights Endfield',
         price: 40.00,
@@ -2166,7 +2056,6 @@ const products = [
         desc: 'Colgante de acrílico coleccionable con diseño de pase de acceso de Administrador Edición Beta oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico transparente de alta densidad con impresión HD de gran definición, herrajes de sujeción con argolla metálica y cinta temática. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2038,
         name: 'Colgante de Cuero Sintético Enddministrador',
         game: 'Arknights Endfield',
         price: 45.00,
@@ -2185,7 +2074,6 @@ const products = [
         desc: 'Taza de cerámica coleccionable oficial de Arknights Endfield, producida en colaboración oficial con Hypergryph. Fabricada en cerámica horneada a alta temperatura de excelente grosor y durabilidad, cuenta con un acabado esmaltado liso y brillante fácil de limpiar. Presenta un diseño de cuerpo cilíndrico en tono blanco con contrastes de color en el asa y la base, acompañado de adorables ilustraciones en estilo chibi de operadoras junto a su tipografía de combate y detalles gráficos de interfaz táctica. Apta para disfrutar bebidas calientes o frías en casa y en la oficina, o para lucir como elemento decorativo en cualquier estantería. Producto oficial con licencia de Hypergryph. Un artículo práctico y lleno de encanto para coleccionistas de Talos-II. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2037,
         name: 'Set de Imanes de Refrigerador Chibi Rompecabezas',
         game: 'Arknights Endfield',
         price: 45.00,
@@ -2195,7 +2083,6 @@ const products = [
         desc: 'Set de imanes coleccionables para refrigerador o superficies metálicas con ilustraciones chibi y diseño estilo piezas de rompecabezas acoplables oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricados con reverso magnético de gran adherencia, capa frontal plastificada con impresión HD de alta resolución y bordes encajables. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2036,
         name: 'Insignia Metálica con Tapa Plegable y Cinta',
         game: 'Arknights Endfield',
         price: 58.00,
@@ -2214,17 +2101,15 @@ const products = [
         desc: 'Funda protectora y portatarjetas coleccionable oficial de Arknights Endfield, correspondiente a la línea temática «Serie BETA HEY», producida en colaboración oficial con Hypergryph. Fabricada en material rígido de alta resistencia con acabado suave al tacto y ventana frontal transparente de protección, decorada con un encantador relieve frontal de personajes en estilo chibi asomándose con simpatía. Su reverso y cuerpo presentan el diseño gráfico característico de credencial técnica de Talos-II en tonos blanco y amarillo corporativo. Incorpora una práctica correa elástica de mano con broche metálico para llevar cómodamente pases de transporte, credenciales de trabajo o tarjetas de identificación escolar. Producto oficial con licencia de Hypergryph. Un accesorio utilitario, tierno y funcional para el día a día. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2035,
         name: 'Colgante de Acrílico Chibi "HEY" Serie Beta',
         game: 'Arknights Endfield',
         price: 34.00,
         gallery: [
             'img/ArkEnd/Version 1.1/ColganeteHEy.png'
         ],
-        desc: 'Colgante de acrílico coleccionable con marco y figura chibi de la colección "HEY" perteneciente a la Serie Beta oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 17]. Confeccionado en acrílico transparente de alta densidad con diseño multicapa en relieve, gráficos HD de gran nitidez y mosquetón plástico resistente para sujetar en mochilas o bolsos[cite: 17]. Producto oficial con empaque protector[cite: 17]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Colgante de acrílico coleccionable con marco y figura chibi de la colección "HEY" perteneciente a la Serie Beta oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico transparente de alta densidad con diseño multicapa en relieve, gráficos HD de gran nitidez y mosquetón plástico resistente para sujetar en mochilas o bolsos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2034,
         name: 'Placa Acrílico Ilustrado "Gunfire Jianghu"',
         game: 'Arknights Endfield',
         price: 72.00,
@@ -2234,7 +2119,6 @@ const products = [
         desc: 'Placa / panel de acrílico panorámico coleccionable con ilustración conceptual "Gunfire Jianghu" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico grueso transparente de alta densidad con impresión HD de alta definición y soportes metálicos en las esquinas para exhibición en escritorio. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2033,
         name: 'Paquete de Pegatinas Chibi "Not Bad"',
         game: 'Arknights Endfield',
         price: 24.00,
@@ -2244,7 +2128,6 @@ const products = [
         desc: 'Paquete de pegatinas decorativas variadas con ilustraciones chibi estilo expresiones de la colección "Not Bad" oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricadas en vinilo resistente con acabado de alta calidad y troquelado individual por figura. Ideal para personalizar notebooks, agendas, laptops y accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2032,
         name: 'Paquete de Pegatinas Chibi Vida Cotidiana Serie Beta',
         game: 'Arknights Endfield',
         price: 24.00,
@@ -2254,7 +2137,6 @@ const products = [
         desc: 'Paquete de pegatinas decorativas variadas con ilustraciones chibi estilo expresiones de vida cotidiana pertenecientes a la Serie Beta oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricadas en vinilo resistente con acabado de alta calidad y troquelado individual por figura. Ideal para personalizar notebooks, agendas, laptops y accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2031,
         name: 'Set de Pegatinas Holográficas Chibi Serie Beta',
         game: 'Arknights Endfield',
         price: 30.00,
@@ -2264,7 +2146,6 @@ const products = [
         desc: 'Set de pegatinas decorativas coleccionables con acabados holográficos/láser y arte chibi perteneciente a la Serie Beta oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricado en vinilo de alta calidad resistente al agua y a los arañazos, con efecto brillante iridiscente y corte preciso troquelado. Ideal para personalizar cuadernos, laptops, fundas de teléfonos o carpetas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2030,
         name: 'Acrilico Escenario Multicapa Serie Beta',
         game: 'Arknights Endfield',
         price: 98.00,
@@ -2274,7 +2155,6 @@ const products = [
         desc: 'Acrilico y diorama multifuncional de acrílico con fondo panorámico y múltiples capas en relieve perteneciente a la Serie Beta oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricado en acrílico transparente de alta densidad con impresión HD de gran definición, efectos visuales de profundidad en 3D y base ensamblable para exhibición en escritorio. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2029,
         name: 'Insignia Metálica Serie Beta',
         game: 'Arknights Endfield',
         price: 42.00,
@@ -2284,7 +2164,6 @@ const products = [
         desc: 'Insignia metálica coleccionable con acabado esmaltado y silueta troquelada de la Serie Beta oficial de Arknights Endfield, producida por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricada en aleación metálica de alta densidad con grabados en relieve, colores esmaltados de gran durabilidad y broche de seguridad en la parte posterior. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2028,
         name: 'Insignia Metálica Rectangular Serie Beta',
         game: 'Arknights Endfield',
         price: 28.00,
@@ -2294,7 +2173,6 @@ const products = [
         desc: 'Insignia metálica coleccionable de formato rectangular con bordes redondeados perteneciente a la Serie Beta oficial de Arknights Endfield, producida por HYPERGRYPH / Mountain Contour (OrbiPom). Fabricada en hojalata de alta resistencia con impresión HD de alta resolución, acabados brillantes y enganche trasero de alfiler para colocación en prendas, mochilas o paneles de exhibición. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2000,
         name: 'Placa de Acrílico "Encargo Cero"',
         game: 'Arknights Endfield',
         price: 70.00,
@@ -2304,7 +2182,6 @@ const products = [
         desc: 'Placa / Adorno de acrílico conmemorativo "Encargo Cero" oficial de Arknights: Endfield. Ilustración panorámica de alta definición con impresión en acrílico prémium y soportes transparentes incluidos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2001,
         name: 'Set de Stand de Acrílico "Máquina de Gachapon de Yvonne"',
         game: 'Arknights Endfield',
         price: 85.00,
@@ -2314,7 +2191,6 @@ const products = [
         desc: 'Set de acrílico interactivo "Máquina de Gachapon de Yvonne" oficial de Arknights: Endfield. Incluye estructura de máquina gacha, mini stand de personaje chibi y accesorios de cápsulas intercambiables en acrílico prémium. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2002,
         name: 'Paquete de Stickers "¿Qué pasa?"',
         game: 'Arknights Endfield',
         price: 24.00,
@@ -2324,7 +2200,6 @@ const products = [
         desc: 'Paquete de stickers conmemorativos "¿Qué pasa?" oficial de Arknights: Endfield. Incluye variedad de diseños chibi impresos en alta calidad con acabado resistente. Ideal para personalizar cuadernos, dispositivos y accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2003,
         name: 'Insignia / Pin Metálico "Hora de Descanso"',
         game: 'Arknights Endfield',
         price: 45.00,
@@ -2334,7 +2209,6 @@ const products = [
         desc: 'Insignia / pin metálico conmemorativo "Hora de Descanso" oficial de Arknights: Endfield. Presenta diseños estilo chibi de los personajes en situaciones de descanso con acabados metálicos de alta calidad e impresión detallada. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2004,
         name: 'Set de Stand de Acrílico "Tiempo de Juego"',
         game: 'Arknights Endfield',
         price: 60.00,
@@ -2344,7 +2218,6 @@ const products = [
         desc: 'Set de Stand de Acrílico "Tiempo de Juego" oficial de Arknights: Endfield. Presenta diseño estilo chibi con los personajes, base de apoyo resistente e impresión de alta definición en acrílico prémium. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2005,
         name: 'Set de Postales "Snapshot 2.0"',
         game: 'Arknights Endfield',
         price: 40.00,
@@ -2354,7 +2227,6 @@ const products = [
         desc: 'Set de postales conmemorativas "Foto de Ingreso 2.0" oficial de Arknights: Endfield. Incluye una colección de postales e imágenes de perfil con ilustraciones en alta resolución de los operadores en cartulina de alta calidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2006,
         name: 'Llavero Colgante Acrílico "Hora de Descanso"',
         game: 'Arknights Endfield',
         price: 40.00,
@@ -2364,7 +2236,6 @@ const products = [
         desc: 'Llavero colgante de acrílico interactivo "Hora de Descanso" oficial de Arknights: Endfield. Diseño en capas con mosquetón resistente e impresiones chibi de alta definición en acrílico prémium. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2023,
         name: 'Insignia Triangular de Acrílico con Clip Operador Vol. 1',
         game: 'Arknights Endfield',
         price: 30.00,
@@ -2378,7 +2249,6 @@ const products = [
         desc: 'Insignia de acrílico coleccionable en formato triangular con clip temático de pase de acceso oficial de Arknights Endfield, producida por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionada en acrílico transparente de alta densidad con fondo impreso en acabado metálico plateado, gráficos HD de gran resolución y clip metálico superior para sujetar en prendas, pases o carpetas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2024,
         name: 'Insignia Triangular de Acrílico con Clip Operador Vol. 2',
         game: 'Arknights Endfield',
         price: 30.00,
@@ -2392,7 +2262,6 @@ const products = [
         desc: 'Insignia de acrílico coleccionable en formato triangular con clip temático de pase de acceso oficial de Arknights Endfield, producida por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionada en acrílico transparente de alta densidad con fondo impreso en acabado metálico plateado, gráficos HD de gran resolución y clip metálico superior para sujetar en prendas, pases o carpetas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2007,
         name: 'Stand de Acrílico de Personaje - Serie Personaje Acrilico Vol.1',
         game: 'Arknights Endfield',
         price: 80.00,
@@ -2405,10 +2274,9 @@ const products = [
             'img/ArkEnd/Acrilico/arknights_endfield_standee_acrilico_last_rite.png',
             'img/ArkEnd/Acrilico/arknights_endfield_standee_acrilico_pogranichnik.png'
         ],
-        desc: 'Stand de acrílico de personaje oficial de Arknights: Endfield. Modelos disponibles: Laevatain, Yvonne, Gilberta, Ardelia, Last Rite y Pogranichnik. Impresión en alta resolución sobre acrílico prémium con base personalizada del juego[cite: 25]. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Stand de acrílico de personaje oficial de Arknights: Endfield. Modelos disponibles: Laevatain, Yvonne, Gilberta, Ardelia, Last Rite y Pogranichnik. Impresión en alta resolución sobre acrílico prémium con base personalizada del juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2008,
         name: 'Stand de Acrílico de Personaje - Serie Personaje Acrilico Vol.2',
         game: 'Arknights Endfield',
         price: 80.00,
@@ -2418,10 +2286,9 @@ const products = [
             'img/ArkEnd/Acrilico/arknights_endfield_standee_acrilico_rossi.png',
             'img/ArkEnd/Acrilico/arknights_endfield_standee_acrilico_perlica.png'
         ],
-        desc: 'Stand de acrílico de personaje oficial de Arknights: Endfield[cite: 26]. Modelos disponibles: Tangtang, Rossi y Perlica[cite: 26]. Impresión en alta resolución sobre acrílico prémium con base personalizada del juego[cite: 26]. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Stand de acrílico de personaje oficial de Arknights: Endfield. Modelos disponibles: Tangtang, Rossi y Perlica. Impresión en alta resolución sobre acrílico prémium con base personalizada del juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2009,
         name: 'Stand de Acrílico de Personaje - Endministrator',
         game: 'Arknights Endfield',
         price: 80.00,
@@ -2433,7 +2300,6 @@ const products = [
         desc: 'Stand de acrílico de personaje oficial de Arknights: Endfield. Modelos disponibles: Endministrador Masculino y Femenina. Impresión en alta resolución sobre acrílico prémium con base personalizada y fondo temático del juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2026,
         name: 'Caja Ciega Colgante de Acrílico Vol 1',
         game: 'Arknights Endfield',
         price: 38.00,
@@ -2447,7 +2313,6 @@ const products = [
         desc: 'Colgante de acrílico coleccionable con diseño de tarjeta de pase con cinta temática oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico transparente de alta densidad con impresión HD de gran definición y argolla metálica con cinta accesoria. Disponible en unidad individual al azar (caja ciega) o en set completo de 5 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2027,
         name: 'Colgante de Acrílico Pase de Enddministrador 1ª Edición',
         game: 'Arknights Endfield',
         price: 40.00,
@@ -2457,17 +2322,15 @@ const products = [
         desc: 'Colgante de acrílico coleccionable con diseño de pase de acceso de Administrador oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en acrílico transparente de alta densidad con impresión HD de gran definición, herrajes de sujeción con argolla metálica y cinta temática. Selección directa de modelo (no sorpresa). Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2010,
         name: 'Paquete de Stickers "Eh Eh Eh"',
         game: 'Arknights Endfield',
         price: 24.00,
         gallery: [
             'img/ArkEnd/Version 1.0/arknights_endfield_pack_stickers_ehehe.png'
         ],
-        desc: 'Paquete de stickers conmemorativos "Eh Eh Eh" oficial de Arknights: Endfield. Incluye variedad de expresiones chibi divertidas de los personajes impresas en alta resolución sobre material resistente. Ideal para personalizar notebooks, laptops y accesorios[cite: 19]. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Paquete de stickers conmemorativos "Eh Eh Eh" oficial de Arknights: Endfield. Incluye variedad de expresiones chibi divertidas de los personajes impresas en alta resolución sobre material resistente. Ideal para personalizar notebooks, laptops y accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2011,
         name: 'Paquete de Stickers "¿Qué haces?"',
         game: 'Arknights Endfield',
         price: 24.00,
@@ -2477,7 +2340,6 @@ const products = [
         desc: 'Paquete de stickers conmemorativos "¿Qué haces?" oficial de Arknights: Endfield. Incluye colección de pegatinas chibi divertidas con expresiones y reacciones variadas de los personajes en impresión brillante de alta definición. Ideal para personalizar laptops, cuadernos y accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2012,
         name: 'Mousepad "Full Standby"',
         game: 'Arknights Endfield',
         price: 85.00,
@@ -2487,7 +2349,6 @@ const products = [
         desc: 'Mousepad / Alfombrilla para escritorio "Standby General" oficial de Arknights: Endfield. Ilustración panorámica en alta resolución con bordes reforzados con costura anti-desgaste y base de goma antideslizante. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2013,
         name: 'Sticker / Parche Metálico "Señales de Tráfico"',
         game: 'Arknights Endfield',
         price: 26.00,
@@ -2497,7 +2358,6 @@ const products = [
         desc: 'Sticker / Parche metálico "Señales de Tráfico" de la serie Full Standby oficial de Arknights: Endfield. Modelos con lemas del juego e íconos de advertencia en acabados metálicos e impresión de alta resistencia. Ideal para personalizar superficies rígidas y accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2014,
         name: 'Llavero Colgante de Peluche Gilberta y Ardelia',
         game: 'Arknights Endfield',
         price: 43.00,
@@ -2507,17 +2367,15 @@ const products = [
         desc: 'Colgante de peluche oficial de la serie Shan Tuantuan de Arknights: Endfield. Versiones disponibles: Gilberta y Ardelia. Fabricado con textura suave al tacto, finos detalles bordados y cadena metálica tipo esferas para colgar en mochilas o bolsos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2025,
         name: 'Llavero Colgante de Peluche Endmin',
         game: 'Arknights Endfield',
         price: 43.00,
         gallery: [
             'img/ArkEnd/Peluche lung/endminpelcheorbim.png'
         ],
-        desc: 'Llavero colgante de peluche coleccionable de la mascota OrbiPom oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom)[cite: 17]. Confeccionado en felpa suave de alta calidad con bordados detallados de expresiones faciales y cadena metálica de esferas superior para colgar en mochilas, bolsos o llaves[cite: 17]. Producto oficial con empaque protector[cite: 17]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Llavero colgante de peluche coleccionable de la mascota OrbiPom oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en felpa suave de alta calidad con bordados detallados de expresiones faciales y cadena metálica de esferas superior para colgar en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2015,
         name: 'Peluche Rabbit Yvonne, Endmin y Lavetain',
         game: 'Arknights Endfield',
         price: 65.00,
@@ -2529,7 +2387,6 @@ const products = [
         desc: 'Peluche oficial de la serie Shan Shan Rabbit de Arknights: Endfield. Diseño de varios personajes con vestimenta y accesorios detallados del personaje, confeccionado en peluche suave de alta calidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2016,
         name: 'Cinta Adhesiva de Embalaje de Emergencia "Modelo A"',
         game: 'Arknights Endfield',
         price: 48.00,
@@ -2575,7 +2432,6 @@ const products = [
         desc: 'Bolso bandolera táctico y utilitario oficial de Arknights Endfield correspondiente a la serie «Diario del Empleado» en su Modelo A, producido en colaboración oficial con Hypergryph. Confeccionado en lona técnica impermeable de alta densidad combinada con poliéster reforzado, ofrece resistencia al desgaste y protección óptima contra salpicaduras. Presenta un vanguardista diseño urbano en tonos blanco, negro y amarillo institucional con estética mecha, destacando parches conmemorativos de identificación técnica, correas frontales con hebillas ajustables grabadas con la inscripción de Endfield, cierres sellados y cordones trenzados de alta tensión. Su amplio compartimento principal junto a sus bolsillos organizadores interiores y exteriores permiten transportar de forma cómoda y segura tabletas, libretas, accesorios y objetos personales. Producto oficial con licencia de Hypergryph. Un accesorio moderno, funcional e indispensable para la vida cotidiana de cualquier operador. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2017,
         name: 'Adorno Lumínico "Supresor de Originium"',
         game: 'Arknights Endfield',
         price: 240.00,
@@ -2585,7 +2441,6 @@ const products = [
         desc: 'Adorno lumínico coleccionable "Supresor de Originium" de la serie "Componente de Energía" oficial de Arknights: Endfield, desarrollado en colaboración por Hypergryph y Star Ring Heavy Industries. Cuenta con efectos de iluminación LED integrados, finos acabados tácticos con textura tipo fibra de carbono y detalles de alta precisión. Producto oficial con empaque protector de colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2018,
         name: 'Cojín de Peluche Grande Confused Chen',
         game: 'Arknights Endfield',
         price: 150.00,
@@ -2595,8 +2450,7 @@ const products = [
         desc: 'Cojín de peluche grande oficial de la serie Shan Tuantuan versión "Confused Chen / Mi Hu Xiao Chen" de Arknights: Endfield. Diseño esférico afelpado con expresión divertida, confeccionado en tela de alta calidad ultrasuave al tacto y relleno acolchado de alta densidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2020,
-        name: 'Sombrilla Plegable Reflectante "Alerta de Tormenta',
+        name: 'Sombrilla Plegable Reflectante "Alerta de Tormenta"',
         game: 'Arknights Endfield',
         price: 125.00,
         gallery: [
@@ -2614,7 +2468,6 @@ const products = [
         desc: 'Set conmemorativo coleccionable oficial de Arknights Endfield correspondiente a la serie temática de turismo y cultura de Hongshan en su edición Modelo A, producido en colaboración oficial con Hypergryph. Incluye un bolso tote de lona técnica resistente en color blanco con correa de hombro ajustable de cinta táctica negra con herrajes reforzados, un set de insignias metálicas circulares con ilustraciones paisajísticas y lemas agrícolas de Talos-II, y un llavero multifuncional con mosquetón metálico junto a dijes acrílicos conmemorativos de bienvenida y buena fortuna. Un paquete completo, práctico y versátil ideal tanto para uso diario como para enriquecer cualquier colección temática. Producto oficial con licencia de Hypergryph. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2020,
         name: 'Caja de Regalo Conmemorativa "Endfield Onboarding Set"',
         game: 'Arknights Endfield',
         price: 198.00,
@@ -2624,7 +2477,6 @@ const products = [
         desc: 'Caja de regalo conmemorativa "Set de Ingreso Endfield" oficial de Arknights: Endfield. Incluye un termo de acero inoxidable con funda táctica, lanyard con colgante de peluche, credencial metálica de personal y puntero/herramienta temática. Presentado en una elegante caja de edición especial ideal para coleccionistas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2047,
         name: 'Camiseta Industrial "Operational Safety"',
         game: 'Arknights Endfield',
         price: 154.00,
@@ -2634,7 +2486,6 @@ const products = [
         desc: 'Camiseta / polo de corte holgado estilo urbano inspirado en el uniforme e iconografía de seguridad industrial oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en algodón de alto gramaje con estampado gráfico de alta durabilidad en espalda y pecho, detalles tipográficos técnicos e insignias temáticas de Endfield Industries. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2048,
         name: 'Camiseta Industrial "Maintenance Team"',
         game: 'Arknights Endfield',
         price: 154.00,
@@ -2644,7 +2495,6 @@ const products = [
         desc: 'Camiseta / polo de corte holgado estilo urbano inspirado en el equipo de mantenimiento e iconografía técnica oficial de Arknights Endfield, producido por HYPERGRYPH / Mountain Contour (OrbiPom). Confeccionado en algodón de alto gramaje con gráfico posterior impreso en alta definición con herramientas y esquemáticos, más detalle icónico en el pecho. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 2049,
         name: 'Camiseta Industrial "Eye Health Notice"',
         game: 'Arknights Endfield',
         price: 154.00,
@@ -2671,14 +2521,14 @@ const products = [
     {
         name: 'Sobre de Expansión Temporada 5 Serie Invocación de los Sabios',
         game: 'Genshin Impact',
-        price: 10.00,
+        price: 15.00,
         variants: [
-            { name: 'Sobre Individual (1 Unidad)', price: 15.00 },
+            { name: 'Sobre Individual (1 Unidad)', price: 15.00 }
         ],
         gallery: [
             'img/Genshin/Cartas/img_1794533280.png'
         ],
-        desc: 'Sobre de cartas coleccionables de expansión oficial para el juego de cartas de Genshin Impact perteneciente a la Temporada 5 de la serie Invocación de los Sabios, producido en colaboración oficial entre miHoYo y ShiningSoul. Cada sobre sellado contiene cartas aleatorias impresas en cartulina de alto gramaje con acabados holográficos, foil y relieves especiales, destacando ilustraciones oficiales de personajes como Furina, Neuvillette, Navia, Wriothesley y Klee junto a cartas de acción y equipamiento. Disponible tanto en sobre individual sellado como en caja expositora completa de 20 sobres, ideal para ampliar mazos competitivos o completar la colección en Teyvat. Producto oficial con licencia de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Sobre de cartas coleccionables de expansión oficial para el juego de cartas de Genshin Impact perteneciente a la Temporada 5 de la serie Invocación de los Sabios, producido en colaboración oficial entre miHoYo y ShiningSoul. Cada sobre sellado contiene cartas aleatorias impresas en cartulina de alto gramaje con acabados holográficos, foil y relieves especiales, destacando ilustraciones oficiales de personajes como Furina, Neuvillette, Navia, Wriothesley y Klee junto a cartas de acción y equipamiento. Presentación en sobre individual sellado, ideal para ampliar mazos competitivos o completar la colección en Teyvat. Producto oficial con licencia de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Llavero Metálico con Efecto Cristalino Tipo Abanico',
@@ -2922,7 +2772,6 @@ const products = [
         desc: 'Set de calendario de escritorio oficial conmemorativo 2027 de Genshin Impact. Incluye estuche rígido temático de lujo, soporte y marco expositor de acrílico transparente de alta resistencia para láminas intercambiables, páginas de calendario con ilustraciones artísticas en alta definición a todo color de personajes y regiones, láminas de planificación y hoja de pegatinas decorativas en estilo chibi. Producto oficial producido bajo licencia de HoYoverse. Una pieza funcional y de gran valor coleccionable para organizar el año y exhibir en escritorios o repisas. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3001,
         name: 'Placa de Acrílico Conmemorativa 6to Aniversario',
         game: 'Genshin Impact',
         price: 68.00,
@@ -2932,7 +2781,6 @@ const products = [
         desc: 'Placa exhibidora de acrílico de edición especial conmemorativa del 6to Aniversario oficial de Genshin Impact, producida por miHoYo / Hoyoverse. Elaborada en acrílico cristalino de alta densidad con bordes biselados e impresión HD de alta durabilidad con la ilustración conmemorativa del evento. Incluye soportes para exhibición en escritorio o repisa. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3002,
         name: 'Boleto Holográfico Conmemorativo 6to Aniversario',
         game: 'Genshin Impact',
         price: 30.00,
@@ -2946,7 +2794,6 @@ const products = [
         desc: 'Boleto coleccionable con efecto láser holográfico de edición especial conmemorativa del 6to Aniversario oficial de Genshin Impact, producido por miHoYo / Hoyoverse. Formato blind box (sobre sorpresa al azar) elaborado con acabados iridiscentes y marcos decorativos de color temático. Disponible en unidad individual al azar o en pack completo de 8 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3003,
         name: 'Standee de Acrílico de Personjes Serie Sudden Snow',
         game: 'Genshin Impact',
         price: 46.00,
@@ -2956,7 +2803,6 @@ const products = [
         desc: 'Standee exhibidor de acrílico con marco de diseño gótico/catedral de la serie "Sudden Snow" oficial de Genshin Impact, producido por miHoYo / Hoyoverse. Fabricado en acrílico cristalino de alta calidad con impresión HD y base para montaje en escritorio o repisa. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3004,
         name: 'Postales Coleccionables Serie Sudden Snow',
         game: 'Genshin Impact',
         price: 22.00,
@@ -2971,9 +2817,9 @@ const products = [
         desc: 'Set de tarjetas y postales coleccionables de la serie "Sudden Snow" oficial de Genshin Impact, producido por miHoYo / Hoyoverse. Impresas en papel de alta calidad con acabados especiales y marcos decorativos. Cada sobre o unidad incluye combinaciones de arte promocional y retratos temáticos de la colección. Disponible en unidad al azar o en pack completo de 18 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3005,
         name: 'Insignia Metálica Circular Serie Sudden Snow',
         game: 'Genshin Impact',
+        price: 18.00,
         variants: [
             { name: 'Unidad (Al azar)', price: 18.00 },
             { name: 'Caja Completa / Pack de 15', price: 240.00 }
@@ -2985,9 +2831,9 @@ const products = [
         desc: 'Insignia metálica circular coleccionable de la serie "Sudden Snow" oficial de Genshin Impact, producida por miHoYo / Hoyoverse. Impresión de alta definición sobre soporte metálico duradero con acabado brillante y enganche posterior de alfiler. Disponible en formato blind box (unidad individual al azar) o en caja completa de 15 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3006,
-        name: 'Colección Commemorativa 6to Aniversario',
+        name: 'Colección Conmemorativa 6to Aniversario',
         game: 'Genshin Impact',
+        price: 18.00,
         variants: [
             { name: 'Insignia Metálica', price: 18.00 },
             { name: 'Pin Espejo', price: 22.00 },
@@ -3000,7 +2846,6 @@ const products = [
         desc: 'Colección de artículos conmemorativos del 6to Aniversario oficial de Genshin Impact, producida por miHoYo / Hoyoverse. Disponible en variantes individuales que incluyen insignias metálicas circulares, pines de espejo, sets de ticket con carta conmemorativa y standees de acrílico de alta calidad. Cada artículo cuenta con acabados especiales y diseños temáticos de la serie. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3007,
         name: 'Colección de Insignias y Cartas Genshin Impact Lohen',
         game: 'Genshin Impact',
         price: 20.00,
@@ -3016,7 +2861,6 @@ const products = [
         desc: 'Colección oficial de mercadería de Genshin Impact inspirada en el personaje Lohen (Arrowhead Unbound), producida por miHoYo / Hoyoverse. Incluye opciones de insignias metálicas coleccionables en 3 formatos (Tipo A Rectangular, Tipo B Circular y Tipo C Ovalado) con enganche de alfiler e impresión HD de alta resolución, así como el set de juego de cartas coleccionables impresas en cartulina rígida de alta calidad con acabado satinado. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3008,
         name: 'Llavero Peluche Chibi Lumine',
         game: 'Genshin Impact',
         price: 82.00,
@@ -3026,7 +2870,6 @@ const products = [
         desc: 'Muñeco de peluche coleccionable estilo chibi de Lumine (Viajera) oficial de Genshin Impact, producido por miHoYo / HoYoverse. Confeccionado en felpa suave de textura corta, detalles faciales bordados con precisión, vestimenta blanca con el símbolo característico en el pecho y relleno de felpa acolchada de alta calidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3009,
         name: 'Juego de Taza de Té con Plato y Cuchara, Silencio interior',
         game: 'Genshin Impact',
         price: 180.00,
@@ -3036,17 +2879,15 @@ const products = [
         desc: 'Set elegante de taza de té de cerámica fina con plato estilizado y cuchara metálica oficial de Genshin Impact, producido por miHoYo / HoYoverse. Presenta bordes ondulados con franjas en tono rosa pastel, emblema dorado temático en relieve central, plato con forma de pétalo/hoja y cuchara metálica de postre. Producto oficial presentado en caja conmemorativa protectora. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3010,
         name: 'Taza de Cerámica Grabada con Cuchara, Regreso de la luna',
         game: 'Genshin Impact',
         price: 225.00,
         gallery: [
             'img/Genshin/Fragil/Juegodetazaregresodeluna.png'
         ],
-        desc: 'Taza de cerámica fina de edición especial con grabado en relieve tridimensional y cuchara metálica temática oficial de Genshin Impact, producida por miHoYo / HoYoverse[cite: 15]. Presenta acabado esmaltado blanco, relieves detallados de estética victoriana/gótica en el cuerpo de la taza, asa geométrica estilizada y cuchara agitadora de metal rematada con adorno alado de luna y estrella[cite: 15]. Producto oficial presentado en caja de regalo protectora. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Taza de cerámica fina de edición especial con grabado en relieve tridimensional y cuchara metálica temática oficial de Genshin Impact, producida por miHoYo / HoYoverse. Presenta acabado esmaltado blanco, relieves detallados de estética victoriana/gótica en el cuerpo de la taza, asa geométrica estilizada y cuchara agitadora de metal rematada con adorno alado de luna y estrella. Producto oficial presentado en caja de regalo protectora. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3011,
         name: 'Peluche Chibi Serie Fantasia nocturna',
         game: 'Genshin Impact',
         price: 152.00,
@@ -3056,7 +2897,6 @@ const products = [
         desc: 'Muñeco de peluche coleccionable estilo chibi con atuendo detallado oficial de Genshin Impact, producido por miHoYo / HoYoverse. Confeccionado en felpa suave de textura fina, bordados faciales de alta precisión, vestimenta detallada según el personaje y relleno de algodón PP acolchado. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3012,
         name: 'Llavero de Peluche Copo de Nieve Serie Invierno Tranquilo',
         game: 'Genshin Impact',
         price: 82.00,
@@ -3066,7 +2906,6 @@ const products = [
         desc: 'Llavero de peluche coleccionable con marco en forma de flor/copo de nieve oficial de Genshin Impact, producido por miHoYo / HoYoverse. Confeccionado en felpa suave de textura acolchada con detalles bordados en el rostro, apliques decorativos temáticos de invierno y cadena metálica dorada con broche para colgar en bolsos o mochilas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3013,
         name: 'Peluche Chibi Serie Invierno Tranquilo',
         game: 'Genshin Impact',
         price: 152.00,
@@ -3076,7 +2915,6 @@ const products = [
         desc: 'Muñeco de peluche coleccionable estilo chibi con temática y atuendo de invierno oficial de Genshin Impact, producido por miHoYo / HoYoverse. Confeccionado en felpa suave de alta calidad, detalles faciales bordados con precisión, ropa invernal detallada según el modelo (con abrigos, bufandas, gorritos y accesorios) y relleno de algodón PP acolchado. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3014,
         name: 'Caja Figura Miniatura Muñeco de Nieve Serie Gelida invernal',
         game: 'Genshin Impact',
         price: 28.00,
@@ -3086,27 +2924,24 @@ const products = [
         desc: 'Figura miniatura coleccionable en formato caja ciega (blind box / al azar) con diseño de muñecos de nieve temáticos de invierno oficial de Genshin Impact, producida por miHoYo / HoYoverse. Fabricada en PVC/ABS de alta calidad con acabados detallados y pintado de precisión. Se envía 1 unidad al azar empaquetada en caja sorpresa individual sellada. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3015,
         name: 'Caja Llavero Mini Figura Colgante Serie Gelida invernal',
         game: 'Genshin Impact',
         price: 43.00,
         gallery: [
             'img/Genshin/Serie Escencia GeLida invernal/colganpjSGI.png'
         ],
-        desc: 'Llavero con mini figura coleccionable en formato caja ciega (blind box / al azar) con diseño de personajes sostenidos de globitos oficiales de Genshin Impact, producido por miHoYo / HoYoverse[cite: 15]. Fabricado en PVC/ABS de alta calidad con acabados detallados, pintado de precisión y correa/cuerda para colgar en celular, mochila o llaves[cite: 15]. Se envía 1 unidad al azar empaquetada en caja sorpresa individual sellada. Producto oficial con empaque protector[cite: 15]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Llavero con mini figura coleccionable en formato caja ciega (blind box / al azar) con diseño de personajes sostenidos de globitos oficiales de Genshin Impact, producido por miHoYo / HoYoverse. Fabricado en PVC/ABS de alta calidad con acabados detallados, pintado de precisión y correa/cuerda para colgar en celular, mochila o llaves. Se envía 1 unidad al azar empaquetada en caja sorpresa individual sellada. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3016,
         name: 'Figura de Colección Paimon Conejo de la Luna',
         game: 'Genshin Impact',
         price: 135.00,
         gallery: [
             'img/Genshin/Figura pequeña/paimondeconejluna.png'
         ],
-        desc: 'Figura de colección oficial de Paimon vistiendo un tierno disfraz de conejo amarillo preparando medicina/mochi con un mortero, producida por miHoYo / HoYoverse[cite: 16]. Fabricada en PVC/ABS de alta calidad con acabados impecables, pintura detallada y la característica corona dorada de Paimon sobre las orejas de conejo[cite: 16]. Producto oficial con empaque protector[cite: 16]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Figura de colección oficial de Paimon vistiendo un tierno disfraz de conejo amarillo preparando medicina/mochi con un mortero, producida por miHoYo / HoYoverse. Fabricada en PVC/ABS de alta calidad con acabados impecables, pintura detallada y la característica corona dorada de Paimon sobre las orejas de conejo. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3017,
         name: 'Colección de Mercadería Odette y Serie Pais de Nieve',
         game: 'Genshin Impact',
         price: 20.00,
@@ -3119,7 +2954,7 @@ const products = [
         gallery: [
             'img/Genshin/6to Aniversario/Seriepaisdenieve.png'
         ],
-        desc: 'Colección oficial de mercadería de Genshin Impact inspirada en Odette, producida por miHoYo / HoYoverse[cite: 16]. Incluye variadas opciones como insignias metálicas circulares con enganche de alfiler, llaveros colgantes de acrílico con enganche metálico de estrella, y placas/standees exhibidores de acrílico de alta definición[cite: 16]. Producto oficial con empaque protector[cite: 16]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Colección oficial de mercadería de Genshin Impact inspirada en Odette, producida por miHoYo / HoYoverse. Incluye variadas opciones como insignias metálicas circulares con enganche de alfiler, llaveros colgantes de acrílico con enganche metálico de estrella, y placas/standees exhibidores de acrílico de alta definición. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Prendas de Invierno Serie Aurora',
@@ -3135,7 +2970,6 @@ const products = [
         desc: 'Línea oficial de prendas térmicas de invierno de la serie temática Aurora de Genshin Impact. Disponible en dos opciones: guantes de punto confeccionados en tejido suave y abrigador con patrones nórdicos tradicionales, puños elásticos acanalados y detalle distintivo de la serie; y manta capa con capucha inspirada en motivos animales temáticos, elaborada en tejido polar de franela de tacto afelpado ultrasuave, cierre frontal de botón y pompones decorativos. Producto oficial producido bajo licencia de HoYoverse. Ideal para protegerse del frío en el hogar o lucir un atuendo acogedor y temático. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3018,
         name: 'Peluche Mascotas Serie de Reencuentro',
         game: 'Genshin Impact',
         price: 72.00,
@@ -3154,7 +2988,6 @@ const products = [
         desc: 'Libro de recetas oficial conmemorativo inspirado en la Brigada de los Gourmets de Genshin Impact. Cuenta con encuadernación de tapa dura de lujo con detalles dorados, papel satinado de alto gramaje con ilustraciones en alta definición a todo color y el paso a paso detallado para recrear los emblemáticos platillos de Teyvat. Incluye obsequios temáticos coleccionables: un posavasos exclusivo con ilustración de huevo frito de Teyvat, sobre conmemorativo y una hoja completa de pegatinas troqueladas con personajes en estilo chibi y sus platos insignia. Producto oficial producido bajo licencia de HoYoverse. Imprescindible para aficionados a la cocina y apasionados del universo del juego. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3019,
         name: 'Set de Placas Ilustradas',
         game: 'Genshin Impact',
         price: 80.00,
@@ -3240,7 +3073,6 @@ const products = [
         desc: 'Polo camiseta femenina oficial de edición especial inspirada en Columbina (Damselette) de Genshin Impact. Confeccionada en algodón peinado de alta suavidad y transpirabilidad en color blanco puro, presenta un corte entallado con bajo de volante plisado, cuello redondo amplio, delicado detalle de flecos colgantes en el hombro y un motivo serigrafiado sutil en el pecho con los emblemas de la luna y las alas de Columbina. Producto oficial producido bajo licencia de HoYoverse. Prenda fresca, elegante y versátil, perfecta para uso diario o para combinar en atuendos casuales temáticos. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3020,
         name: 'Caja Sorpresa de Figura Miniatura Vida Escolar',
         game: 'Genshin Impact',
         price: 75.00,
@@ -3251,10 +3083,9 @@ const products = [
         gallery: [
             'img/Genshin/Caja Sorpresa/cajaescolarchibi.png'
         ],
-        desc: 'Figura miniatura coleccionable estilo chibi con temática de vida escolar/academia oficial de Genshin Impact, producida por miHoYo / HoYoverse[cite: 15]. Fabricada en PVC/ABS de alta calidad con pintado detallado, accesorios temáticos (instrumentos, cámaras, cuadernos, bolsos) y base transparente de exhibición[cite: 15]. Disponible en unidad individual al azar (caja ciega) o en set completo de 12 unidades en caja sellada[cite: 15]. Producto oficial con empaque protector[cite: 15]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Figura miniatura coleccionable estilo chibi con temática de vida escolar/academia oficial de Genshin Impact, producida por miHoYo / HoYoverse. Fabricada en PVC/ABS de alta calidad con pintado detallado, accesorios temáticos (instrumentos, cámaras, cuadernos, bolsos) y base transparente de exhibición. Disponible en unidad individual al azar (caja ciega) o en set completo de 12 unidades en caja sellada. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3021,
         name: 'Colección de Papelería y Accesorios Chibi (Nicole)',
         game: 'Genshin Impact',
         price: 16.00,
@@ -3269,7 +3100,6 @@ const products = [
         desc: 'Colección oficial de mercadería en estilo chibi de Genshin Impact inspirada en el personaje Nicole, producida por miHoYo / HoYoverse. Incluye opciones de insignia metálica circular con enganche de alfiler, llavero colgante de acrílico con gancho dorado, y bloc de notas adhesivas desplegable para escritorio con ilustraciones ilustradas en HD. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3022,
         name: 'Colección de Insignias y Láminas Sandrone',
         game: 'Genshin Impact',
         price: 22.00,
@@ -3282,7 +3112,6 @@ const products = [
         desc: 'Colección oficial de mercadería de Genshin Impact, producida por miHoYo / HoYoverse. Incluye opciones de insignias metálicas circulares con acabado brillante y enganche de alfiler, así como cuadros / láminas ilustradas rígidas con acabado tipo shikishi y bordes decorativos con impresión HD de alta resolución. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3023,
         name: 'Colección Serie Skin Charlote y Citlali',
         game: 'Genshin Impact',
         price: 19.00,
@@ -3299,7 +3128,6 @@ const products = [
         desc: 'Colección oficial de mercadería temática de atuendos especiales (skins) de Genshin Impact, producida por miHoYo / HoYoverse. Incluye opciones de insignias metálicas circulares con enganche de alfiler e impresión HD con acabados brillantes, y standees de acrílico transparente de alta densidad con base decorativa y escenario de exhibición. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3024,
         name: 'Colección de Temática teatro de mesa Genshin Impact',
         game: 'Genshin Impact',
         price: 19.00,
@@ -3314,7 +3142,6 @@ const products = [
         desc: 'Colección oficial de mercadería temática de Genshin Impact con elegante diseño de marcos clásicos, producida por miHoYo / HoYoverse. Incluye insignias metálicas circulares con enganche de alfiler, juego de boletos/tickets conmemorativos de papel premium con acabados especiales, y standees de acrílico de alta densidad con marco barroco ornamentado y base exhibidora. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3025,
         name: 'Stand de Acrílico Ilustrado Serie Invierno',
         game: 'Genshin Impact',
         price: 58.00,
@@ -3324,14 +3151,13 @@ const products = [
         desc: 'Placa exhibidora / standee de acrílico coleccionable con ilustración detallada sobre fondo ornamental oficial de Genshin Impact, producida por miHoYo / HoYoverse. Fabricada en acrílico transparente de alta densidad con impresión HD de gran nitidez, bordes pulidos y base encajable para exhibición en escritorio o estantería. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 3026,
         name: 'Insignia Metálica Ilustrada Serie Invierno',
         game: 'Genshin Impact',
         price: 18.00,
         gallery: [
             'img/Genshin/Serie Invierno tranquilo/pinginvierno.png'
         ],
-        desc: 'Insignia metálica coleccionable circular oficial de Genshin Impact, producida por miHoYo / HoYoverse[cite: 16]. Fabricada en hojalata de alta resistencia con impresión HD de gran nitidez, capa protectora de acabado brillante y enganche trasero de alfiler para colocar en mochilas, prendas o exhibidores[cite: 16]. Producto oficial con empaque protector[cite: 16]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Insignia metálica coleccionable circular oficial de Genshin Impact, producida por miHoYo / HoYoverse. Fabricada en hojalata de alta resistencia con impresión HD de gran nitidez, capa protectora de acabado brillante y enganche trasero de alfiler para colocar en mochilas, prendas o exhibidores. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     /* ------------------------------------------------------------------- HI3RD ------------------------------------------------------------------------------------------------ */
     {
@@ -3350,7 +3176,7 @@ const products = [
         gallery: [
             'img/Honkai_Impact_3rd/llavero_acrilico_articulado_chibi_leysee.jpg'
         ],
-        desc: 'Llavero acrílico coleccionable oficial de Honkai Impact 3rd protagonizado por Leysee en adorables expresiones chibi, producido con licencia oficial de miHoYo. Fabricado en metacrilato acrílico transparente de alta resistencia con impresión de doble cara a todo color y acabado brillante, presenta un ingenioso diseño articulado con remache metálico giratorio y correa degradada en tonos violáceos con el logotipo oficial del juego. Muestra a Leysee sosteniendo carteles expresivos de aprobación en verde por un lado y de negación en rojo por el reverso, acompañado de un resistente mosquetón metálico plateado. Un accesorio divertido, ligero y lleno de personalidad ideal para colgar en mochilas, llaves o estuches. Producto oficial con licencia de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Llavero acrílico coleccionable oficial de Honkai Impact 3rd protagonizado por Seele en adorables expresiones chibi, producido con licencia oficial de miHoYo. Fabricado en metacrilato acrílico transparente de alta resistencia con impresión de doble cara a todo color y acabado brillante, presenta un ingenioso diseño articulado con remache metálico giratorio y correa degradada en tonos violáceos con el logotipo oficial del juego. Muestra a Seele sosteniendo carteles expresivos de aprobación en verde por un lado y de negación en rojo por el reverso, acompañado de un resistente mosquetón metálico plateado. Un accesorio divertido, ligero y lleno de personalidad ideal para colgar en mochilas, llaves o estuches. Producto oficial con licencia de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     /* ------------------------------------------------------------------- WUWA4000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- WUWA4000 ------------------------------------------------------------------------------------------------ */
@@ -3359,7 +3185,7 @@ const products = [
     /* ------------------------------------------------------------------- WUWA4000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- WUWA4000 ------------------------------------------------------------------------------------------------ */
     {
-        name: 'Figura Iuno 1/7 ',
+        name: 'Figura Iuno 1/7',
         game: 'Wuthering Waves',
         price: 920.00,
         gallery: [
@@ -3374,7 +3200,7 @@ const products = [
         gallery: [
             'img/Wuwa/Figura Escala/img_1793944113.png'
         ],
-        desc: 'Impresionante figura de colección oficial a escala producida por SSR-FIGURE en colaboración oficial con Kuro Games[cite: 20]. Fabricada en PVC y ABS de alta calidad con acabados de pintura prémium, captura con absoluta fidelidad y elegancia a la resonadora sosteniendo en alto su distintivo títere de combate[cite: 20]. Destaca por el minucioso trabajo en el dinamismo de su larga cabellera rubia, los delicados pliegues de su vestimenta con detalles dorados y telas semitransparentes en degradado celeste, culminando en una base diorama con efectos de salpicadura de agua translúcida de gran impacto visual[cite: 20]. Una pieza de exhibición imprescindible para los coleccionistas del universo de Solaris-3. Producto oficial con licencia de Kuro Games[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Impresionante figura de colección oficial a escala producida por SSR-FIGURE en colaboración oficial con Kuro Games. Fabricada en PVC y ABS de alta calidad con acabados de pintura prémium, captura con absoluta fidelidad y elegancia a la resonadora sosteniendo en alto su distintivo títere de combate. Destaca por el minucioso trabajo en el dinamismo de su larga cabellera rubia, los delicados pliegues de su vestimenta con detalles dorados y telas semitransparentes en degradado celeste, culminando en una base diorama con efectos de salpicadura de agua translúcida de gran impacto visual. Una pieza de exhibición imprescindible para los coleccionistas del universo de Solaris-3. Producto oficial con licencia de Kuro Games. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Figura Lynae 1/7',
@@ -3405,10 +3231,9 @@ const products = [
         gallery: [
             'img/Wuwa/Figura/img_1793944791.png'
         ],
-        desc: 'Peluche articulado coleccionable oficial de Wuthering Waves producido por NICE FUN en colaboración oficial con Kuro Games[cite: 19]. Confeccionado en felpa suave de textura aterciopelada y detalles bordados con gran esmero, reproduce con delicadeza la estética y los atuendos tradicionales ceremoniales de Jinhsi y Changli[cite: 19]. Destaca por sus accesorios textiles tridimensionales en capas, motivos florales, lazos ornamentales y aplicaciones doradas con acabado prémium[cite: 19]. Su estructura permite mantenerlo en posición sentada, convirtiéndolo en un adorno encantador para repisas, camas o escritorios[cite: 19]. Producto oficial con licencia de Kuro Games[cite: 19]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche articulado coleccionable oficial de Wuthering Waves producido por NICE FUN en colaboración oficial con Kuro Games. Confeccionado en felpa suave de textura aterciopelada y detalles bordados con gran esmero, reproduce con delicadeza la estética y los atuendos tradicionales ceremoniales de Jinhsi y Changli. Destaca por sus accesorios textiles tridimensionales en capas, motivos florales, lazos ornamentales y aplicaciones doradas con acabado prémium. Su estructura permite mantenerlo en posición sentada, convirtiéndolo en un adorno encantador para repisas, camas o escritorios. Producto oficial con licencia de Kuro Games. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 4001,
         name: 'Colgante de Acrílico con Campana Serie tour del lago Wuthering Waves',
         game: 'Wuthering Waves',
         price: 44.00,
@@ -3418,7 +3243,6 @@ const products = [
         desc: 'Colgante decorativo de acrílico con diseño de estilo tradicional chino oficial de Wuthering Waves, producido por KURO GAMES. Elaborado en acrílico transparente de alta densidad con ilustración HD, complementado con cuerda para colgar, una cascabel/campana metálica y borla de hilo sedoso de alta calidad. Ideal para colgar en bolsos, mochilas o estanterías. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 4002,
         name: 'Set de Tarjetas Ilustradas Serie tour del lago Wuthering Waves',
         game: 'Wuthering Waves',
         price: 28.00,
@@ -3428,17 +3252,15 @@ const products = [
         desc: 'Set coleccionable de papelería fina de estilo tradicional chino oficial de Wuthering Waves, producido por KURO GAMES. Incluye tarjetas de colección con arte conceptual impreso en alta definición sobre papel de gramaje premium y marcadores de página a juego con detalles ilustrados. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 4003,
         name: 'Lámina Ilustrada de Acrílico Estilo Serie tour del lago Wuthering Waves',
         game: 'Wuthering Waves',
         price: 45.00,
         gallery: [
             'img/Wuwa/Tour del Lago Moyun de Mingchao/placaacrilicaserietourmichao.png'
         ],
-        desc: 'Lámina / cuadro de acrílico coleccionable estilo shikishi con arte conceptual de estilo tradicional chino oficial de Wuthering Waves, producido por KURO GAMES[cite: 16]. Fabricado en acrílico transparente de alta densidad con borde dorado ornamentado e impresión HD de gran nitidez y fidelidad de color[cite: 16]. Producto oficial con empaque protector[cite: 16]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Lámina / cuadro de acrílico coleccionable estilo shikishi con arte conceptual de estilo tradicional chino oficial de Wuthering Waves, producido por KURO GAMES. Fabricado en acrílico transparente de alta densidad con borde dorado ornamentado e impresión HD de gran nitidez y fidelidad de color. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 4004,
         name: 'Insignia Metálica Rectangular Serie Tour del lago Wuthering Waves',
         game: 'Wuthering Waves',
         price: 22.00,
@@ -4067,7 +3889,7 @@ const products = [
         desc: 'Peluche coleccionable en formato esférico / bola de las mascotas oficiales de Aniimo, producido por Pawprint Studio. Confeccionado en felpa ultra suave de alta calidad con bordados detallados en el rostro y elementos distintivos. Relleno de algodón PP de gran esponjosidad y firmeza, ideal para apretar, decorar escritorios o añadir a colecciones de peluches. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Insignia Metálico Mascotas Traviesas Aniimo',
+        name: 'Insignia Metálica Mascotas Traviesas Aniimo',
         game: 'ANIIMO',
         price: 18.00,
         gallery: [
@@ -4076,7 +3898,6 @@ const products = [
         desc: 'Insignia / pin metálico circular con ilustración oficial de las mascotas coleccionables de Aniimo, producido por Pawprint Studio. Fabricado en hojalata de alta calidad con acabado brillante, impresión HD sobre fondo anaranjado e incluye broche de seguridad en la parte posterior. Ideal para personalizar mochilas, bolsos, estuches o itabags. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8006,
         name: 'Etiqueta de Equipaje / Luggage Tag ANIIMO',
         game: 'ANIIMO',
         price: 40.00,
@@ -4086,7 +3907,6 @@ const products = [
         desc: 'Etiqueta de equipaje / identificador para maleta con silueta de camper oficial de ANIIMO, producido por Pawprint Studio. Confeccionada en cuero sintético PU de alta calidad con ilustración frontal impresa en HD, ventana trasera transparente con tarjeta de identificación de datos (nombre y teléfono) y correa de sujeción ajustable con hebilla metálica. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8007,
         name: 'Insignia Metálica Circular ANIIMO',
         game: 'ANIIMO',
         price: 18.00,
@@ -4100,7 +3920,6 @@ const products = [
         desc: 'Insignia metálica circular coleccionable oficial de ANIIMO, producida por Pawprint Studio. Fabricada en base metálica de alta calidad con impresión HD de las criaturas/mascotas del juego, acabado suave al tacto y enganche posterior de alfiler. Disponible por unidad individual o en pack con la colección completa de 5 personajes. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8008,
         name: 'Marco de Acrílico para Fotos ANIIMO',
         game: 'ANIIMO',
         price: 28.00,
@@ -4114,7 +3933,6 @@ const products = [
         desc: 'Marco de acrílico portafotos / marco exhibidor con diseño temático oficial de ANIIMO, producido por Pawprint Studio. Fabricado en acrílico transparente de alta definición con ranura para insertar fotos o photocards, bordes decorados con ilustraciones de criaturas/mascotas y base rígida de soporte. Disponible por unidad individual o en pack completo de 5 modelos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8009,
         name: 'Stand de Acrílico Multicapa Escenario ANIIMO',
         game: 'ANIIMO',
         price: 74.00,
@@ -4124,7 +3942,6 @@ const products = [
         desc: 'Set de diorama / standee de acrílico multicapa con diseño de escenario de estación / parada oficial de ANIIMO, producido por Pawprint Studio. Fabricado en acrílico transparente de alta definición con piezas encajables que incluyen fondo, letrero, banca y múltiples personajes/mascotas para armar una escena tridimensional completa sobre una base fija. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8010,
         name: 'Estuche Carpeta para Billetes y Cards ANIIMO',
         game: 'ANIIMO',
         price: 34.00,
@@ -4134,7 +3951,6 @@ const products = [
         desc: 'Estuche portadocumentos y organizador de tickets/cards estilo maleta con asa oficial de ANIIMO, producido por Pawprint Studio. Confeccionado en plástico rígido resistente con diseño impreso HD en tonos pasteles, ilustración central de los personajes, broche de cierre seguro y asa superior para fácil transporte. Ideal para almacenar y proteger tickets conmemorativos, boletos, sobres OPP y cards de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8011,
         name: 'Bolso Cosmetiquero Transparente ANIIMO',
         game: 'ANIIMO',
         price: 52.00,
@@ -4144,7 +3960,6 @@ const products = [
         desc: 'Bolso cosmetiquero transparente oficial de ANIIMO, producido por Pawprint Studio. Confeccionado en PVC/PU impermeable con ventana frontal transparente, ilustración HD de la escena de personajes en la estación, bordes reforzados en tono verde pastel y cierre de cremallera superior suave. Ideal para organizar artículos de cuidado personal, cosméticos o accesorios de viaje. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8012,
         name: 'Gorro de Pescador ANIIMO',
         game: 'ANIIMO',
         price: 110.00,
@@ -4154,7 +3969,6 @@ const products = [
         desc: 'Gorro de pescador / sombrero tipo bucket oficial de ANIIMO, producido por Pawprint Studio. Confeccionado en algodón textil de alta calidad en tono azul claro grisáceo, con parche bordado de personaje en el ala, etiqueta temática central de la estación, detalles de bordado blanco y borde inferior con acabado deshilachado de estilo urbano y forro con patrón a rayas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8000,
         name: 'Peluche Mascotas ANIIMO',
         game: 'ANIIMO',
         price: 68.00,
@@ -4168,7 +3982,6 @@ const products = [
         desc: 'Peluche coleccionable oficial de la serie ANIIMO de Pawprint Studio. Disponible en tres adorables personajes con textura afelpada ultrasuave, finos detalles bordados y acabados de alta calidad. Opción de compra individual o set completo de 3 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8001,
         name: 'Set de Pins Esmaltados en Caja Decorativa ANIIMO',
         game: 'ANIIMO',
         price: 100.00,
@@ -4178,11 +3991,11 @@ const products = [
         desc: 'Set de pins esmaltados coleccionables oficiales de la serie ANIIMO de Pawprint Studio. Incluye insignias metálicas con acabado esmaltado de alta calidad y detalles vibrantes de las criaturas de ANIIMO, presentados en un empaque especial de exhibición tipo diorama. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8002,
         name: 'Llavero Acrílico Mascotas ANIIMO',
         game: 'ANIIMO',
+        price: 34.00,
         variants: [
-            { name: 'Unidad (A elección', price: 34.00 },
+            { name: 'Unidad (A elección)', price: 34.00 },
             { name: 'Pack Completo (x3)', price: 91.00 }
         ],
         gallery: [
@@ -4191,7 +4004,6 @@ const products = [
         desc: 'Llavero acrílico coleccionable oficial de la serie ANIIMO de Pawprint Studio. Fabricado en acrílico transparente de alta durabilidad con impresión a doble cara de alta resolución y mosquetón metálico para sujetar a llaves o bolsos. Opción de compra individual o pack completo de 3 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8003,
         name: 'Alfombra Decorativa de Piso',
         game: 'ANIIMO',
         price: 220.00,
@@ -4201,7 +4013,6 @@ const products = [
         desc: 'Alfombra decorativa de piso oficial de la serie ANIIMO de Pawprint Studio. Diseño troquelado con ilustración de mascota recostada sobre césped verde, elaborada en tejido afelpado de alta densidad suave al tacto y base antideslizante para mayor seguridad. Ideal para dormitorio o zona de descanso. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8004,
         name: 'Set de Clips Decorativos ANIIMO',
         game: 'ANIIMO',
         price: 22.00,
@@ -4211,7 +4022,6 @@ const products = [
         desc: 'Set de clips decorativos coleccionables oficiales de la serie ANIIMO de Pawprint Studio. Incluye diversos diseños de las criaturas de ANIIMO en un soporte de libreta/exhibidor temático. Impresión de alta definición con acabado brillante y resistente. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 8005,
         name: 'Títeres de Mano de Peluche ANIIMO',
         game: 'ANIIMO',
         price: 64.00,
@@ -4231,7 +4041,6 @@ const products = [
     /* ------------------------------------------------------------------- GF11000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- GF11000 ------------------------------------------------------------------------------------------------ */
     {
-        id: 11000,
         name: 'Insignia Táctica de Goma PVC Serie Accompanying',
         game: 'Girls Frontline',
         price: 22.00,
@@ -4242,7 +4051,6 @@ const products = [
         desc: 'Insignia táctica fabricada en goma de PVC flexible oficial de Girls Frontline, producida por SUNBORN. Diseñada con respaldo de velcro para adherir a mochilas, chaquetas o equipo táctico. Disponible en modelos como copos de nieve con orejas de conejo, placa ELMO, planeta decorativo y logo del escuadrón DEFY. Impresión en relieve con excelente durabilidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11001,
         name: 'Insignia Metálica Circular de Personajes',
         game: 'Girls Frontline',
         price: 24.00,
@@ -4252,9 +4060,9 @@ const products = [
         desc: 'Insignia metálica circular coleccionable oficial de Girls Frontline, producida por SUNBORN. Cuenta con acabados de alta definición e ilustraciones detalladas de personajes como Groza, Cheeta, Colphne, Tololo, Nemesis, Littara, Mayung, ar, Ksenia, Peritya, Mosinnagant, Sabrina, Qiongyu, Daiyan, Nagant y Vepley. Incluye enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11002,
         name: 'Insignia Holográfica Doble Serie Heatwave Memory 2026',
         game: 'Girls Frontline',
+        price: 24.00,
         variants: [
             { name: 'Unidad (Al azar)', price: 24.00 },
             { name: 'Caja Completa / Pack de 10', price: 216.00 }
@@ -4265,7 +4073,6 @@ const products = [
         desc: 'Insignia metálica coleccionable con efecto doble destello/holográfico de la serie "Heatwave Memory 2026" oficial de Girls Frontline, producida por SUNBORN. Formato blind box (sobre sorpresa al azar). Incluye a personajes como Persicaria, Soppo, AR-15, AK-12, Undine, Klukai, Jefuty, Cheyanne, M4A1 y Lige. Disponible en unidad individual al azar o en pack completo de 10 unidades. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11003,
         name: 'Insignia Metálica Doble Destello Serie Frontline Imprint',
         game: 'Girls Frontline',
         price: 28.00,
@@ -4275,7 +4082,6 @@ const products = [
         desc: 'Insignia metálica de hojalata con acabado especial doble destello de la serie "Frontline Imprint" oficial de Girls Frontline, producida por SUNBORN. Impresión de alta resolución con efectos de brillo holográfico/brillante. Disponible en diseños de personajes como Leva, Klukai, Makiatto y Qiuhua. Incluye enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11004,
         name: 'Insignia Metálica Doble Destello Klukai',
         game: 'Girls Frontline',
         price: 28.00,
@@ -4285,17 +4091,15 @@ const products = [
         desc: 'Insignia metálica coleccionable con acabado especial de doble destello de Klukai (HK416) en su versión de traje de baño "Azure Orbit", oficial de Girls Frontline, producida por SUNBORN. Impresión de alta calidad sobre soporte metálico duradero con enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11005,
         name: 'Insignia Metálica Doble Destello Lainie',
         game: 'Girls Frontline',
         price: 28.00,
         gallery: [
             'img/GFL/Insignia/insignialaine.png'
         ],
-        desc: 'Insignia metálica coleccionable con acabado especial de doble destello del personaje Lainie (镜茧与囚蝶 / Mirror Chrysalis & Caged Butterfly) oficial de Girls Frontline, producida por SUNBORN. Impresión de alta definición sobre soporte metálico duradero con enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Insignia metálica coleccionable con acabado especial de doble destello del personaje Lainie (Mirror Chrysalis & Caged Butterfly) oficial de Girls Frontline, producida por SUNBORN. Impresión de alta definición sobre soporte metálico duradero con enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11006,
         name: 'Set de Stickers Chibi Serie I.O.P Tactical Doll',
         game: 'Girls Frontline',
         price: 16.00,
@@ -4305,7 +4109,6 @@ const products = [
         desc: 'Paquete de stickers en versión Q (chibi) de la serie I.O.P Tactical Doll oficial de Girls Frontline, producido por SUNBORN. Cada paquete incluye 9 piezas de stickers troquelados de alta calidad con expresiones divertidas y variadas. Disponible en modelos temáticos de personajes como Krolik, Soppo, Astrea e Igret. Ideal para decorar cuadernos, laptops o accesorios. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11007,
         name: 'Set de Tarjetas Fotográficas Coleccionables Serie Tender Whispers / Photo Card Set',
         game: 'Girls Frontline',
         price: 22.00,
@@ -4315,7 +4118,6 @@ const products = [
         desc: 'Set de tarjetas fotográficas de colección de la serie Tender Whispers oficial de Girls Frontline, producido por SUNBORN. Impresas en papel fotográfico de alta calidad con efecto de marco estilo Polaroid y firmas metálicas impresas. Incluye variantes de personajes como Klukai, Makiatto y Groza en distintas poses e ilustraciones. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11008,
         name: 'Boleto Holográfico',
         game: 'Girls Frontline',
         price: 22.00,
@@ -4325,7 +4127,6 @@ const products = [
         desc: 'Boleto coleccionable con efecto láser holográfico de la serie "Frontline Imprint" oficial de Girls Frontline, producido por SUNBORN. Impresión de alta definición con acabados iridiscentes que cambian con el brillo de la luz. Disponible en diseños de personajes como Klukai, Qiuhua, Makiatto y Leva. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11009,
         name: 'Boleto Holográfico Vol. 2',
         game: 'Girls Frontline',
         price: 22.00,
@@ -4335,7 +4136,6 @@ const products = [
         desc: 'Boleto coleccionable con efecto láser holográfico de la serie Frontline Imprint oficial de Girls Frontline, producido por SUNBORN. Impresión de alta resolución con acabados iridiscentes que reflejan la luz. Disponible en diseños de personajes como Helen, Lewis, Voymastina, Alva y Suomi. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11010,
         name: 'Insignia Rectangular Serie After-School Operation',
         game: 'Girls Frontline',
         price: 24.00,
@@ -4345,7 +4145,6 @@ const products = [
         desc: 'Insignia metálica rectangular de la serie "After-School Operation" oficial de Girls Frontline, producida por SUNBORN. Diseñada con estilo de cartas de juego e ilustraciones detalladas de personajes en uniforme escolar como OTs-14, Leva, Klukai, Cheyanne y Soppo. Incluye enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11011,
         name: 'Insignia Alva y Voymastina Mate con Relieve',
         game: 'Girls Frontline',
         price: 25.00,
@@ -4355,7 +4154,6 @@ const products = [
         desc: 'Insignia metálica con acabado mate y textura en relieve de alta calidad oficial de Girls Frontline, producida por SUNBORN. Disponible en modelos de los personajes Alva y Voymastina con detalles tácticos y acabados de alta precisión. Incluye enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11012,
         name: 'Tarjeta Transparente Acrílica Festival de Música',
         game: 'Girls Frontline',
         price: 28.00,
@@ -4365,7 +4163,6 @@ const products = [
         desc: 'Tarjeta transparente de acrílico para tomar fotografías con marco temático del festival de música (Music Festival) oficial de Girls Frontline, producida por SUNBORN. Fabricada en acrílico cristalino con detalles impresos de la serie y cadena de perlas de colores para transportar como llavero o accesorio. Disponible en 3 modelos con diseños chibi de personajes. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 11013,
         name: 'Folder de Doble Capa Serie Tactical Doll',
         game: 'Girls Frontline',
         price: 32.00,
@@ -4381,7 +4178,6 @@ const products = [
     /* ------------------------------------------------------------------- NIKKE12000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- NIKKE12000 ------------------------------------------------------------------------------------------------ */
     {
-        id: 11013,
         name: 'Portacartas Deslizante Acrílico Alicia',
         game: 'Goddess of Victory: NIKKE',
         price: 42.00,
@@ -4391,7 +4187,7 @@ const products = [
         desc: 'Llavero portacartas deslizante de acrílico con arte oficial de Alice en su versión Wonderland Bunny (Conejita del País de las Maravillas) perteneciente a la serie Nueva Esperanza de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado en acrílico multicapa de alta calidad con sistema de extracción para tarjetas fotográficas, photocards o pases de transporte, e incluye argolla metálica rosa con dije decorativo de zanahoria. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Insignia Metálico Chibi Meme "Crown"',
+        name: 'Insignia Metálica Chibi Meme "Crown"',
         game: 'Goddess of Victory: NIKKE',
         price: 22.00,
         gallery: [
@@ -4406,7 +4202,7 @@ const products = [
         gallery: [
             'img/Nikke/Colgante/amuletoreflectante.png'
         ],
-        desc: 'Llavero de material reflectante de la serie "Doro" temática veraniega oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Diseñado en formato de silueta con cadena de bolitas metálica e incluye etiqueta con nombre en relieve ("DORO" / "ELDORO")[cite: 15]. Fabricado con capas reflectantes de alta visibilidad, ideal para colgar en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Llavero de material reflectante de la serie "Doro" temática veraniega oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Diseñado en formato de silueta con cadena de bolitas metálica e incluye etiqueta con nombre en relieve ("DORO" / "ELDORO"). Fabricado con capas reflectantes de alta visibilidad, ideal para colgar en mochilas, bolsos o llaves. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Soporte Acrílico Giratorio Chibi',
@@ -4449,7 +4245,7 @@ const products = [
         desc: 'Soporte acrílico de exhibición con diseño de tira de película de cine y detalles tipográficos oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado en acrílico rígido transparente con impresión HD de gran resolución, disponible en variantes de personaje con su respectiva base y tiras de fotogramas temáticas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Insignia Metálico "Boom! The Ghost! / Beauty Full Shot"',
+        name: 'Insignia Metálica "Boom! The Ghost! / Beauty Full Shot"',
         game: 'Goddess of Victory: NIKKE',
         price: 20.00,
         variants: [
@@ -4489,7 +4285,7 @@ const products = [
         desc: 'Mousepad con silueta recortada del personaje "Doro" en su edición de verano oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Confeccionado en tela de microfibra de deslizamiento suave con superficie de alta precisión, bordes reforzados y base de goma antideslizante. Ideal para complementar la configuración de tu escritorio con estilo coleccionable. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Insignia Metálico Chibi Meme "Doro"',
+        name: 'Insignia Metálica Chibi Meme "Doro"',
         game: 'Goddess of Victory: NIKKE',
         price: 22.00,
         gallery: [
@@ -4552,13 +4348,13 @@ const products = [
         desc: 'Llavero acrílico conmemorativo de aniversario con colgante de cordón trenzado de estilo tradicional oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado en acrílico rígido transparente con impresión HD a todo color, dijes inferiores de corte romboidal y argolla dorada de alta durabilidad. Ideal para personalizar mochilas, bolsos, llaves o itabags. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Insignia Metálico de Personaje',
+        name: 'Insignia Metálica de Personaje',
         game: 'Goddess of Victory: NIKKE',
         price: 20.00,
         gallery: [
             'img/Nikke/Insignia/isnignirappisirn.png'
         ],
-        desc: 'Insignia / pin metálico circular con ilustraciones oficiales de la colección conmemorativa de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite[cite: 17]. Fabricado en hojalata de alta densidad con acabado brillante, impresión HD y detalles tipográficos temáticos, e incluye broche de seguridad en la parte posterior. Perfecto para personalizar mochilas, bolsos, estuches o itabags. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Insignia / pin metálico circular con ilustraciones oficiales de la colección conmemorativa de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado en hojalata de alta densidad con acabado brillante, impresión HD y detalles tipográficos temáticos, e incluye broche de seguridad en la parte posterior. Perfecto para personalizar mochilas, bolsos, estuches o itabags. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Set de Polaroid y Insignia Metálica Trajes Especiales',
@@ -4576,7 +4372,7 @@ const products = [
         gallery: [
             'img/Nikke/General/laminaperjrefre.png'
         ],
-        desc: 'Shikishi coleccionable con efecto lenticular 3D / cambio de imagen oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado sobre soporte de cartón rígido de alta calidad con bordes dorados e impresión lenticular HD que alterna la ilustración según el ángulo de visión[cite: 17]. Ideal para exhibición en escritorio, repisa o coleccionar en marcos. Producto oficial con empaque protector[cite: 17]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Shikishi coleccionable con efecto lenticular 3D / cambio de imagen oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado sobre soporte de cartón rígido de alta calidad con bordes dorados e impresión lenticular HD que alterna la ilustración según el ángulo de visión. Ideal para exhibición en escritorio, repisa o coleccionar en marcos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Soporte Acrílico de Exhibición de Personaje',
@@ -4585,7 +4381,7 @@ const products = [
         gallery: [
             'img/Nikke/Tema/acrilictemrappsosp.png'
         ],
-        desc: 'Soporte acrílico de exhibición de personaje oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado en acrílico rígido transparente de alta calidad con impresión HD a todo color, bordes pulidos y base rectangular decorativa con detalles temáticos para exhibición en escritorio o vitrina[cite: 16]. Producto oficial con empaque protector[cite: 16]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Soporte acrílico de exhibición de personaje oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Fabricado en acrílico rígido transparente de alta calidad con impresión HD a todo color, bordes pulidos y base rectangular decorativa con detalles temáticos para exhibición en escritorio o vitrina. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Llavero de Rollo de Película Film CG Conmemorativo',
@@ -4603,7 +4399,7 @@ const products = [
         gallery: [
             'img/Nikke/Tema/acrilicanivers.png'
         ],
-        desc: 'Shikishi coleccionable conmemorativo del aniversario oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite[cite: 17]. Confeccionado sobre tabla de cartón rígido de alta calidad con bordes biselados e ilustración a todo color con acabado brillante e impresión HD de gran resolución. Ideal para exhibición en escritorio, repisa o coleccionar en marcos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Shikishi coleccionable conmemorativo del aniversario oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Confeccionado sobre tabla de cartón rígido de alta calidad con bordes biselados e ilustración a todo color con acabado brillante e impresión HD de gran resolución. Ideal para exhibición en escritorio, repisa o coleccionar en marcos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Tarjeta Metálica Conmemorativa de Comandante Aniversario',
@@ -4612,7 +4408,7 @@ const products = [
         gallery: [
             'img/Nikke/General/terjtametalic.png'
         ],
-        desc: 'Tarjeta coleccionable de metal conmemorativa del aniversario con diseño de credencial oficial de Comandante ("Central Government Authorized Commander") de Goddess of Victory: NIKKE, producida por Shift Up / Level Infinite[cite: 17]. Confeccionada en aleación metálica rígida de alta calidad con grabado de precisión, acabado mate y detalles tipográficos temáticos en reliev. Ideal para coleccionar en billeteras, porta credenciales o exhibir en estuche. Producto oficial con empaque protector[cite: 17]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Tarjeta coleccionable de metal conmemorativa del aniversario con diseño de credencial oficial de Comandante ("Central Government Authorized Commander") de Goddess of Victory: NIKKE, producida por Shift Up / Level Infinite. Confeccionada en aleación metálica rígida de alta calidad con grabado de precisión, acabado mate y detalles tipográficos temáticos en reliev. Ideal para coleccionar en billeteras, porta credenciales o exhibir en estuche. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Placa Acrílica con Capa de Vapor Interactivamente Retirable NIKKE',
@@ -4621,7 +4417,7 @@ const products = [
         gallery: [
             'img/Nikke/General/adornomagnetico.png'
         ],
-        desc: 'Placa / bloque acrílico interactivo de exhibición con efecto de condensación / vapor de agua magnetizado oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite[cite: 17]. Diseñado en acrílico rígido multicapa de alta calidad que permite retirar o colocar la placa frontal con textura de vapor mediante fijación magnética, revelando la ilustración interior. Ideal para exhibir en escritorio, repisa o vitrina de colección. Producto oficial con empaque protector[cite: 17]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Placa / bloque acrílico interactivo de exhibición con efecto de condensación / vapor de agua magnetizado oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Diseñado en acrílico rígido multicapa de alta calidad que permite retirar o colocar la placa frontal con textura de vapor mediante fijación magnética, revelando la ilustración interior. Ideal para exhibir en escritorio, repisa o vitrina de colección. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Peluche Chibi Sentado "Cinderella"',
@@ -4630,7 +4426,7 @@ const products = [
         gallery: [
             'img/Nikke/Peluche/peluchcindirella.png'
         ],
-        desc: 'Peluche de colección en postura sentada del personaje Cinderella oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite[cite: 17]. Confeccionado en felpa suave de alta calidad con bordados detallados de alta precisión en el rostro y traje[cite: 17]. Diseñado con relleno de algodón PP de gran firmeza para mantenerse erguido, ideal para decorar escritorios, camas o estantes coleccionables[cite: 17]. Producto oficial con etiqueta y empaque protector[cite: 17]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche de colección en postura sentada del personaje Cinderella oficial de Goddess of Victory: NIKKE, producido por Shift Up / Level Infinite. Confeccionado en felpa suave de alta calidad con bordados detallados de alta precisión en el rostro y traje. Diseñado con relleno de algodón PP de gran firmeza para mantenerse erguido, ideal para decorar escritorios, camas o estantes coleccionables. Producto oficial con etiqueta y empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     /* ------------------------------------------------------------------- BA13500 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- BA13500 ------------------------------------------------------------------------------------------------ */
@@ -4759,10 +4555,10 @@ const products = [
         game: 'Blue Archive',
         price: 22.00,
         variants: [
-            { name: 'Pin Metalico', price: 38.00 },
-            { name: 'Stand Acrilico', price: 68.00 },
             { name: 'Juego de Tarjeta', price: 22.00 },
-            { name: 'Juego de Llavero', price: 46.00 }
+            { name: 'Pin Metalico', price: 38.00 },
+            { name: 'Juego de Llavero', price: 46.00 },
+            { name: 'Stand Acrilico', price: 68.00 }
         ],
         gallery: [
             'img/BA/Hallowenmistery/img_1793481452.png'
@@ -4906,7 +4702,7 @@ const products = [
         gallery: [
             'img/BA/Veranotrinity/img_1793486897.png'
         ],
-        desc: 'Peluche coleccionable oficial de la línea Costa Colorida con temática de traje de baño de Blue Archive[cite: 13]. Confeccionado en felpa suave de alta calidad con relleno esponjoso de algodón PP, finos detalles bordados en el rostro y diseño chibi representativo de los personajes[cite: 13]. Producto oficial producido bajo licencia de NEXON Games y Yostar[cite: 13]. Ideal para decorar repisas, dormitorios o vitrinas de colección. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Peluche coleccionable oficial de la línea Costa Colorida con temática de traje de baño de Blue Archive. Confeccionado en felpa suave de alta calidad con relleno esponjoso de algodón PP, finos detalles bordados en el rostro y diseño chibi representativo de los personajes. Producto oficial producido bajo licencia de NEXON Games y Yostar. Ideal para decorar repisas, dormitorios o vitrinas de colección. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Set de Peluche Seia y su Auto Descapotable Traje de Baño',
@@ -4951,7 +4747,7 @@ const products = [
         gallery: [
             'img/BA/coleccionable/img_1793487906.png'
         ],
-        desc: 'Tarjeta de transporte público oficial conmemorativa en colaboración especial con Shanghai Public Transportation Card y China T-Union inspirada en la temática Momo Friends de Blue Archive[cite: 17]. Elaborada en PVC rígido de alta densidad con chip integrado, acabado brillante de alta definición al frente con múltiples personajes de la serie y reverso estilizado con diseño de postal[cite: 17]. Producto oficial producido bajo licencia de NEXON Games & Yostar[cite: 17]. Excelente artículo de colección o para uso funcional en sistemas compatibles. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Tarjeta de transporte público oficial conmemorativa en colaboración especial con Shanghai Public Transportation Card y China T-Union inspirada en la temática Momo Friends de Blue Archive. Elaborada en PVC rígido de alta densidad con chip integrado, acabado brillante de alta definición al frente con múltiples personajes de la serie y reverso estilizado con diseño de postal. Producto oficial producido bajo licencia de NEXON Games & Yostar. Excelente artículo de colección o para uso funcional en sistemas compatibles. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Caja de Regalo Conmemorativa Festival de Medio Otoño',
@@ -5122,7 +4918,6 @@ const products = [
         desc: 'Espectacular figura estática a escala de colección oficial producida bajo licencia de Yostar. Elaborada en PVC y ABS de alta fidelidad, destaca por el impecable nivel de detalle en su exuberante cabellera plateada con mechones en caída dinámica, sus orejas puntiagudas estilizadas y una expresión facial cautivadora. Luce un sofisticado atuendo en tonos azul y negro con bordes ondulados, corsé detallado con adornos dorados, mangas guante y medias con patrones ornamentales sobre una sólida base de exposición en gradiente azul. Cada pliegue de la vestimenta y acabado de pintura ha sido recreado con máxima precisión artesanal para capturar la esencia visual del personaje. Producto oficial con licencia de Yostar. Una pieza central de lujo imprescindible para vitrinas de alta gama y entusiastas del coleccionismo prémium. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13015,
         name: 'Llavero de Acrílico con Cadena Chibi',
         game: 'Stella Sora',
         price: 20.00,
@@ -5134,7 +4929,6 @@ const products = [
         desc: 'Llavero de acrílico en versión chibi con tira acrílica articulada oficial de Stella Sora, producido por Yostar. Fabricado en acrílico cristalino transparente con impresión HD de colores vivos, grabado de nombre en la tira articulada y cadena de bolitas metálica para fácil sujeción. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13016,
         name: 'Stand de Acrílico a Escala',
         game: 'Stella Sora',
         price: 58.00,
@@ -5153,7 +4947,6 @@ const products = [
         desc: 'Standee exhibidor de acrílico con ilustración oficial a escala completa de Stella Sora, producido por Yostar. Fabricado en acrílico cristalino de alta densidad con impresión HD de colores intensos, corte preciso de silueta y base rectangular personalizada con diseño de tablero para exhibición en escritorio o estantería. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13020,
         name: 'Lámina de Acrílico Cuadrada',
         game: 'Stella Sora',
         price: 42.00,
@@ -5169,7 +4962,6 @@ const products = [
         desc: 'Lámina / panel de acrílico cuadrado coleccionable con ilustración de escenas del juego oficial de Stella Sora, producido por Yostar. Fabricado en acrílico rígido cristalino con bordes biselados de acabado holográfico iridiscente e impresión en alta definición de paisajes y personajes. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13014,
         name: 'Stand de Acrílico - Serie Moda',
         game: 'Stella Sora',
         price: 58.00,
@@ -5180,7 +4972,6 @@ const products = [
         desc: 'Standee exhibidor de acrílico con ilustración oficial a escala completa de Stella Sora, producido por Yostar. Fabricado en acrílico transparente de alta densidad con impresión HD de colores intensos, corte preciso de silueta y base ovalada personalizada para exhibición en escritorio o estantería. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13017,
         name: 'Set de Insignias Metálicas Circulares Dobles',
         game: 'Stella Sora',
         price: 32.00,
@@ -5198,7 +4989,6 @@ const products = [
         desc: 'Set de insignias metálicas circulares coleccionables de Stella Sora, producido por Yostar. Incluye dos insignias por personaje con ilustraciones oficiales en color y tono estilizado con acabados brillantes, tipografía holográfica y enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13001,
         name: 'Juego de Posavasos Acrílico',
         game: 'Stella Sora',
         price: 45.00,
@@ -5208,7 +4998,6 @@ const products = [
         desc: 'Juego de posavasos de acrílico decorativos oficiales de Stella Sora, producido por Yostar. Fabricados en acrílico transparente de alta resistencia con ilustración impresa en alta definición de la saga y marco circular protector. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13002,
         name: 'Colgante Metálico Giratorio de Doble Cara Serie Demon King',
         game: 'Stella Sora',
         price: 72.00,
@@ -5218,7 +5007,6 @@ const products = [
         desc: 'Llavero / colgante metálico con pieza central giratoria de doble cara con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Fabricado en aleación metálica resistente con marco romboidal, enganche superior en forma de estrella y acabados en esmalte de alta calidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13003,
         name: 'Marioneta de Peluche Serie Demon King',
         game: 'Stella Sora',
         price: 110.00,
@@ -5228,7 +5016,6 @@ const products = [
         desc: 'Marioneta de mano confeccionada en peluche de felpa suave con temática del Rey Demonio oficial de Stella Sora, producida por Yostar. Diseñada con detalles bordados en el rostro, vestimenta de tela con acabados detallados y apertura posterior para manipular como títere. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13004,
         name: 'Stand de Acrílico Chibi Serie Sueño de Verano',
         game: 'Stella Sora',
         price: 32.00,
@@ -5238,7 +5025,6 @@ const products = [
         desc: 'Standee exhibidor de acrílico en versión chibi de la serie Sueño de Verano (Dive In! Nova Seaside) oficial de Stella Sora, producido por Yostar. Fabricado en acrílico cristalino de alta calidad con impresión HD, detalles playeros y base temática para exhibición en escritorio o repisa. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13005,
         name: 'Cojín / Almohada Formada Serie Sueño de Verano',
         game: 'Stella Sora',
         price: 68.00,
@@ -5248,7 +5034,6 @@ const products = [
         desc: 'Cojín decorativo troquelado en versión chibi de la serie Sueño de Verano oficial de Stella Sora, producido por Yostar. Confeccionado con tela de tacto suave de alta Calidad y relleno acolchado de gran densidad. Presenta ilustraciones impresas en alta resolución con temática veraniega y bordes contorneados. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13006,
         name: 'Llavero de Acrílico con Correa Serie Sueño de Verano',
         game: 'Stella Sora',
         price: 36.00,
@@ -5258,7 +5043,6 @@ const products = [
         desc: 'Llavero de acrílico con correa textil de la serie Sueño de Verano (Dive In! Nova Seaside) oficial de Stella Sora, producido por Yostar. Fabricado en acrílico transparente con impresión en alta resolución, acompañado de correa decorativa con grabado temático y mosquetón metálico para sujetar a mochilas o bolsos. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13007,
         name: 'Tarjeta Coleccionable Serie Sueño de Verano',
         game: 'Stella Sora',
         price: 22.00,
@@ -5268,7 +5052,6 @@ const products = [
         desc: 'Tarjeta coleccionable de la serie Sueño de Verano (Dive In! Nova Seaside) oficial de Stella Sora, producida por Yostar. Impresa en papel grueso de alta calidad con acabado especial brillante y diseño a doble cara que incluye ilustraciones en estilo normal y chibi veraniego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13008,
         name: 'Insignia Metálica Serie Sueño de Verano',
         game: 'Stella Sora',
         price: 24.00,
@@ -5278,7 +5061,6 @@ const products = [
         desc: 'Insignia metálica circular coleccionable de la serie Sueño de Verano oficial de Stella Sora, producida por Yostar. Fabricada en soporte metálico resistente con impresión HD de alta definición, acabado brillante iridiscente y enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13009,
         name: 'Imán Cuadrado Chibi',
         game: 'Stella Sora',
         price: 26.00,
@@ -5288,7 +5070,6 @@ const products = [
         desc: 'Imán decorativo cuadrado en versión chibi oficial de Stella Sora, producido por Yostar. Fabricado en soporte acrílico rígido con esquina redondeadas, impresión en alta definición de expresiones y escenas cotidianas, e imán posterior de alta adherencia para superficies metálicas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13010,
         name: 'Portacredencial de Acrílico con Gancho Metálico',
         game: 'Stella Sora',
         price: 30.00,
@@ -5298,7 +5079,6 @@ const products = [
         desc: 'Portacredencial / funda protectora de acrílico con diseño de tarjeta de identificación oficial de Stella Sora, producido por Yostar. Fabricado en acrílico rígido transparente con impresión en alta definición, espacio interno para credencial o tarjeta personal y gancho mosquetón metálico para sujeción. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13011,
         name: 'Peluche en Saco de Dormir',
         game: 'Stella Sora',
         price: 72.00,
@@ -5309,7 +5089,6 @@ const products = [
         desc: 'Peluche de felpa suave en formato de saco de dormir con antifaz oficial de Stella Sora, producido por Yostar. Confeccionado con materiales de alta calidad, detalles bordados en el rostro y accesorio de saco textil acolchado con parche decorativo. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13012,
         name: 'Cuadro Ilustrativo de Acrílico',
         game: 'Stella Sora',
         price: 50.00,
@@ -5319,7 +5098,6 @@ const products = [
         desc: 'Cuadro expositor de acrílico con ilustración oficial de alta resolución de Stella Sora, producido por Yostar. Fabricado en panel acrílico rígido cristalino con bordes biselados, impresión HD de colores vibrantes y detalles en tonos lilas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13013,
         name: 'Insignia Metálica Ovalada Serie Demon King',
         game: 'Stella Sora',
         price: 22.00,
@@ -5329,7 +5107,6 @@ const products = [
         desc: 'Insignia metálica ovalada coleccionable de la serie con temática del Rey Demonio oficial de Stella Sora, producida por Yostar. Fabricada en soporte metálico resistente con impresión HD de alta definición, finos detalles dorados y enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13018,
         name: 'Cojín de Peluche Rostro Chibi',
         game: 'Stella Sora',
         price: 64.00,
@@ -5339,7 +5116,6 @@ const products = [
         desc: 'Cojín de peluche acolchado con forma de rostro chibi oficial de Stella Sora, producido por Yostar. Confeccionado en felpa ultra suave de alta calidad con expresiones faciales bordadas en detalle y relleno mullido. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13019,
         name: 'Llavero de Acrílico Traje de Baño',
         game: 'Stella Sora',
         price: 38.00,
@@ -5349,7 +5125,6 @@ const products = [
         desc: 'Llavero de acrílico coleccionable con ilustración oficial en traje de baño de Stella Sora, producido por Yostar. Fabricado en acrílico transparente de alta densidad con fondo con textura acuática, impresión HD de colores vibrantes y enganche metálico superior en forma de flor o estrella. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13021,
         name: 'Caja de Regalo Conmemorativa Serie Demon King',
         game: 'Stella Sora',
         price: 192.00,
@@ -5363,7 +5138,6 @@ const products = [
         desc: 'Caja de regalo coleccionable de edición conmemorativa de la serie con temática del Rey Demonio oficial de Stella Sora, producida por Yostar. Presenta un empaque rígido especial de lujo con acabados holográficos, marco geométrico con ilustración en alta definición y contenido exclusivo para coleccionistas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13022,
         name: 'Stand de Acrílico Pijama Boss',
         game: 'Stella Sora',
         price: 62.00,
@@ -5374,7 +5148,6 @@ const products = [
         desc: 'Standee exhibidor de acrílico con ilustración oficial en atuendo de pijama / descanso de Stella Sora, producido por Yostar. Fabricado en acrílico transparente de alta definición con detalles impresos en fondo claro, pieza decorativa con elemento de ajedrez y base rectangular rígida para exhibición en escritorio. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13023,
         name: 'Taza de Cerámica con Asa en Forma de Corazón Serie Demon King',
         game: 'Stella Sora',
         price: 60.00,
@@ -5384,7 +5157,6 @@ const products = [
         desc: 'Taza de cerámica coleccionable con asa en forma de corazón de la serie con temática del Rey Demonio oficial de Stella Sora, producida por Yostar. Fabricada en cerámica blanca de alta calidad con impresión HD de ilustraciones en versión chibi del Rey Demonio y la Viajera, acompañada de tipografía estilizada del juego. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13024,
         name: 'Imán de Acrílico Forma de Flor',
         game: 'Stella Sora',
         price: 22.00,
@@ -5394,7 +5166,6 @@ const products = [
         desc: 'Imán decorativo de acrílico troquelado en forma de flor de cerezo oficial de Stella Sora, producido por Yostar. Fabricado en acrílico grueso de alta transparencia con ilustración portrait impresa en alta definición, bordes perfilados en forma de flor e imán de alta adherencia para superficies metálicas. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13025,
         name: 'Llavero de Acrílico Doble Dijes Chibi Serie Demon King',
         game: 'Stella Sora',
         price: 24.00,
@@ -5404,7 +5175,6 @@ const products = [
         desc: 'Llavero de acrílico coleccionable con dijes dobles de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Incluye figura chibi del personaje junto a un dije acrílico con forma de pieza de ajedrez, fabricados en acrílico transparente con impresión HD de alta definición y sujetador de guaya/cable metálico con cierre de rosca. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13026,
         name: 'Antifaz para Dormir',
         game: 'Stella Sora',
         price: 48.00,
@@ -5414,7 +5184,6 @@ const products = [
         desc: 'Antifaz de descanso para dormir oficial de Stella Sora, producido por Yostar. Confeccionado en tela suave al tacto y transpirable con diseño impreso de ojos, bordes reforzados, detalles decorativos aplicados y banda elástica posterior ajuste cómodo. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13027,
         name: 'Alfombrilla para Ratón Serie Demon King',
         game: 'Stella Sora',
         price: 35.00,
@@ -5424,7 +5193,6 @@ const products = [
         desc: 'Mousepad / alfombrilla para ratón de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Fabricado en superficie textil suave de alta precisión con impresión HD de colores oscuros intensos, bordes reforzados antideshilachado y base de goma antideslizante para máximo agarre. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13028,
         name: 'Alfombrilla de Escritorio Pajama Party',
         game: 'Stella Sora',
         price: 55.00,
@@ -5434,7 +5202,6 @@ const products = [
         desc: 'Deskmat / alfombrilla de escritorio extra grande con ilustración oficial de la pijama party de Stella Sora, producido por Yostar. Fabricado en superficie de tela microtejida suave de alta precisión para un excelente deslizamiento del ratón, bordes con costura reforzada y base de goma natural antideslizante. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13029,
         name: 'Colgante Acrílico Gemelo Serie Demon King',
         game: 'Stella Sora',
         price: 32.00,
@@ -5444,37 +5211,33 @@ const products = [
         desc: 'Colgante decorativo y standee de acrílico con corte en forma de gema facetada de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Fabricado en acrílico rígido cristalino con bordes biselados, ilustración HD de alta definición, cordón de sujeción para colgar y soporte/caballete transparente para exhibición en escritorio. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13030,
         name: 'Marco de Acrílico Flotante Serie Demon King',
         game: 'Stella Sora',
         price: 60.00,
         gallery: [
             'img/Stella Sora/Acrilico/Sereiepionergrand.png'
         ],
-        desc: 'Standee exhibidor de acrílico multicapa en formato de marco flotante de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Fabricado en acrílico transparente de alta densidad con marco exterior grabado en detalles celestiales y estelares, ilustración HD en capa interior y base circular graduada para un efecto de profundidad tridimensional. Producto oficial con empaque protector[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Standee exhibidor de acrílico multicapa en formato de marco flotante de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Fabricado en acrílico transparente de alta densidad con marco exterior grabado en detalles celestiales y estelares, ilustración HD en capa interior y base circular graduada para un efecto de profundidad tridimensional. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13031,
         name: 'Standee de Acrílico Escala Serie Demon King',
         game: 'Stella Sora',
         price: 58.00,
         gallery: [
             'img/Stella Sora/Acrilico/acrilcstandreyde.png'
         ],
-        desc: 'Standee exhibidor de acrílico a escala de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar[cite: 20]. Fabricado en acrílico transparente de alta densidad con impresión HD de alta definición, corte de silueta preciso y base temática con tipografía estilizada para exhibición en escritorio o estantería[cite: 20]. Producto oficial con empaque protector[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Standee exhibidor de acrílico a escala de la serie con temática del Rey Demonio oficial de Stella Sora, producido por Yostar. Fabricado en acrílico transparente de alta densidad con impresión HD de alta definición, corte de silueta preciso y base temática con tipografía estilizada para exhibición en escritorio o estantería. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13032,
         name: 'Insignia Metálica Circular Holográfica Serie Demon King',
         game: 'Stella Sora',
         price: 20.00,
         gallery: [
             'img/Stella Sora/Insignia/reydemseriepione.png'
         ],
-        desc: 'Insignia metálica circular coleccionable de la serie con temática del Rey Demonio oficial de Stella Sora, producida por Yostar[cite: 20]. Fabricada en base metálica resistente con impresión HD de ilustraciones de personajes, acabado brillante con detalles tipográficos holográficos iridiscentes y enganche posterior de alfiler[cite: 20]. Producto oficial con empaque protector[cite: 20]. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Insignia metálica circular coleccionable de la serie con temática del Rey Demonio oficial de Stella Sora, producida por Yostar. Fabricada en base metálica resistente con impresión HD de ilustraciones de personajes, acabado brillante con detalles tipográficos holográficos iridiscentes y enganche posterior de alfiler. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13033,
         name: 'Muñeco de Pájaro Pingüino',
         game: 'Stella Sora',
         price: 62.00,
@@ -5484,7 +5247,6 @@ const products = [
         desc: 'Muñeco de peluche coleccionable de la mascota ave/pingüino con corbatín oficial de Stella Sora, producido por Yostar. Confeccionado en felpa suave de textura corta, detalles faciales bordados, moño morado de fieltro y relleno acolchado de alta densidad. Producto oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 13000,
         name: 'Serie Viajero Despertar',
         game: 'Stella Sora',
         price: 25.00,
@@ -5504,7 +5266,6 @@ const products = [
     /* ------------------------------------------------------------------- RG14000 ------------------------------------------------------------------------------------------------ */
     /* ------------------------------------------------------------------- RG14000 ------------------------------------------------------------------------------------------------ */
     {
-        id: 14000,
         name: 'Set de Pins Blind Box HEARTSTEEL',
         game: 'Riot Games',
         price: 43.00,
@@ -5519,7 +5280,6 @@ const products = [
         desc: 'Set de pins coleccionables en caja ciega (Blind Box) de la banda HEARTSTEEL de League of Legends. Disponible en caja individual aleatoria o en pack completo de 6 unidades sin repetir. Incluye insignias metálicas con acabado esmaltado de alta calidad y diseños estilo chibi de los integrantes: Ezreal, Kayn, Aphelios, Yone, K\'Sante y Sett. Producto oficial de Riot Games con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 14001,
         name: 'Caja sorpresa de Keycaps Decorativos para Teclado',
         game: 'Riot Games',
         price: 61.00,
@@ -5535,7 +5295,6 @@ const products = [
         desc: 'Set de keycaps decorativos coleccionables para teclado en caja ciega (Blind Box) de VALORANT, en colaboración con Soap Studio. Diseños en miniatura estilo chibi con los agentes del juego, ideales para personalizar teclas mecánicas estándar. Producto oficial de Riot Games con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        id: 14002,
         name: 'Colgante de Peluche Agentes de VALORANT',
         game: 'Riot Games',
         price: 55.00,

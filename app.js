@@ -35,7 +35,7 @@ let renderedCount = 0;
 
 function getProductSortPrice(product) {
     if (product.variants && product.variants.length > 0) {
-        return Number(product.variants[0].price) || 0;
+        return Math.min(...product.variants.map(v => Number(v.price) || 0));
     }
     return Number(product.price) || 0;
 }
@@ -65,7 +65,7 @@ function createProductCard(product) {
     const mainImg = product.gallery && product.gallery.length > 0 ? product.gallery[0] : '';
 
     const priceDisplay = product.variants && product.variants.length > 0
-        ? `Desde S/ ${product.variants[0].price.toFixed(2)}`
+        ? `Desde S/ ${getProductSortPrice(product).toFixed(2)}`
         : `S/ ${(product.price || 0).toFixed(2)}`;
 
     const card = document.createElement('div');
