@@ -153,63 +153,382 @@ const products = [
         desc: 'Coleccion de Cartas de colaboracion de Zenless Zone Zero x Flash Soul Vol2. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Serie Shadow - Insignia',
+        name: 'Serie Shadow - Insignia - Claret y Roxy (Flint Works)',
         game: 'Zenless Zone Zero',
         price: 22.00,
         gallery: [
-            'img/ZZZ/Insignia reflectante Shadow Serie/serieshafdowpingclaretroxy.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_external_strategy.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_yunkui_summit.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/SSpolicia.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_anby_alt.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_angels_of_delusion.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_belobog.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_cissia.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_covenant_of_dayat.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_cunning_hares.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_hsos6.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_jane_doe.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_krampus_authority.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_neps.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_obol_orphis_magus.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_phaethon.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_seed.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_sigrid.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_soldier11.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_sons_of_calydon.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_spook_shack.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_trigger.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_victoria_housekeeping.png',
-            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_vivian_hugo.png'
+            'img/ZZZ/Insignia reflectante Shadow Serie/serieshafdowpingclaretroxy.png'
         ],
-        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
-        name: 'Serie Shadow - Porta Tarjeta / Llavero',
+        name: 'Serie Shadow - Insignia - External Strategy',
         game: 'Zenless Zone Zero',
-        price: 35.00,
+        price: 22.00,
         gallery: [
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/shadowcolganteclaretroxy.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_15.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_16.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_17.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_18.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_01.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_02.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_03.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_04.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_05.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_06.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_07.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_08.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_09.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_10.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_11.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_12.png',
-            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_13.png',
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_external_strategy.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Yunkui Summit',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_yunkui_summit.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Zhu Yuan, Qingyi y Seth (N.E.P.S.)',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/SSpolicia.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Anby (Alt)',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_anby_alt.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Angels of Delusion',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_angels_of_delusion.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Belobog',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_belobog.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Cissia',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_cissia.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Covenant of Dayat',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_covenant_of_dayat.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Cunning Hares',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_cunning_hares.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - HSOS6',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_hsos6.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Jane Doe',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_jane_doe.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Krampus Authority',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_krampus_authority.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - N.E.P.S.',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_neps.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Obol (Orphie y Magus)',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_obol_orphis_magus.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Phaethon',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_phaethon.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Seed',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_seed.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Sigrid',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_sigrid.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Soldier 11',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_soldier11.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Sons of Calydon',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_sons_of_calydon.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Spook Shack',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_spook_shack.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Trigger',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_trigger.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Victoria Housekeeping',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_victoria_housekeeping.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Insignia - Vivian y Hugo',
+        game: 'Zenless Zone Zero',
+        price: 22.00,
+        gallery: [
+            'img/ZZZ/Insignia reflectante Shadow Serie/zzz_insignia_vivian_hugo.png'
+        ],
+        desc: 'Serie Shadow: Insignia metálica coleccionable oficial de Zenless Zone Zero. Incluye acabado de alta calidad y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Claret y Roxy (Flint Works)',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/shadowcolganteclaretroxy.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Cissia',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_15.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - HSOS6',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_16.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Belobog',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_17.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Sons of Calydon',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_18.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Krampus Authority',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_01.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Victoria Housekeeping',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_02.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Spook Shack',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_03.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Anby (Soldier 0)',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_04.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Edición 05',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_05.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Escuadrón Obol',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_07.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Yunkui Summit',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_08.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Cunning Hares',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_09.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - N.E.P.S.',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_10.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Phaethon (Belle y Wise)',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_11.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Vivian y Hugo',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_12.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Angels of Delusion',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
+            'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_13.png'
+        ],
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Serie Shadow - Porta Tarjeta / Llavero - Stars of Lyra (Astra Yao y Evelyn)',
+        game: 'Zenless Zone Zero',
+        price: 34.00,
+        gallery: [
             'img/ZZZ/Colgante doble de acrílico Shadow Serie/Shadow_Colgante_14.png'
         ],
-        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Disponible en variados personajes de la colección. Tiempo estimado de importación: 2 a 3 meses.'
+        desc: 'Serie Shadow: Porta tarjeta con llavero coleccionable oficial de Zenless Zone Zero. Incluye enganche metálico, marco rígido y empaque protector original de miHoYo. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Serie Cinema - Tarjeta / Card Coleccionable',
@@ -1387,6 +1706,20 @@ const products = [
         desc: 'Figuras coleccionables oficiales en formato chibi de la serie ChatChat de Arknights: Endfield, producidas en colaboración oficial con Hypergryph. Fabricadas en PVC y ABS de alta calidad con acabados prémium, presentan a las operadoras Gilberta y Levatián en posturas dinámicas y expresivas compartiendo un refrigerio, incluyendo accesorios a escala como mesa de centro, sándwich, bandeja y bebidas. Disponibles de manera individual por personaje o en un conveniente combo completo con ambas figuras. Producto oficial con licencia de Hypergryph. Una pieza decorativa encantadora y llena de personalidad para cualquier vitrina o escritorio. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
+        name: 'Figuras Chibi Serie ChatChat Arcane y Liino',
+        game: 'Arknights Endfield',
+        price: 157.00,
+        variants: [
+            { name: 'Arcane', price: 157.00 },
+            { name: 'Liino', price: 157.00 },
+            { name: 'Combo Completo (Arcane + Liino)', price: 296.00 }
+        ],
+        gallery: [
+            'img/ArkEnd/Figuras/arknights_endfield_chatchat_figuras_chibi_arcane_liino.jpg'
+        ],
+        desc: 'Encantadoras figuras chibi oficiales de la serie ChatChat producidas por Hypergryph y OrbiPom para Arknights: Endfield. Disponibles de forma individual (Arcane o Liino) o en set completo de dos figuras con adorables accesorios de merienda y mesita para armar una escena de escritorio única. Acabados detallados en PVC y ABS, ideales para coleccionistas. Producto 100% oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
         name: 'Figura a Escala 1/7 "Zhuang Fangyi"',
         game: 'Arknights Endfield',
         price: 1400.00,
@@ -1394,6 +1727,24 @@ const products = [
             'img/ArkEnd/Figuras/Zhuangfangyi.png'
         ],
         desc: 'Figura a escala 1/7 altamente detallada de Zhuang Fangyi oficial de Arknights Endfield, producida por HYPERGRYPH en colaboración con Myethos. Fabricada en PVC y ABS de máxima calidad, incluye base diorama dinámica con efectos de dragón translúcidos, armas y estructura temática. Incluye lámina/shikishi conmemorativa exclusiva como bonus de preventa. Producto oficial con caja de colección y empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Figura a Escala 1/7 "Chen Qianyu"',
+        game: 'Arknights Endfield',
+        price: 827.00,
+        gallery: [
+            'img/ArkEnd/Figuras/arknights_endfield_figura_escala_1_7_chen_qianyu.jpg'
+        ],
+        desc: 'Imponente figura coleccionable a escala 1/7 de Chen Qianyu, de Arknights: Endfield, fabricada por APEX TOYS bajo licencia oficial de Hypergryph. Destaca por su pose dinámica con espadas dobles, detallado esculpido en su atuendo táctico, cola y cabello en movimiento, además de una base temática de exhibición. Producto 100% oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
+    },
+    {
+        name: 'Figura a Escala 1/7 "Yvonne" (Edición Diorama)',
+        game: 'Arknights Endfield',
+        price: 1138.00,
+        gallery: [
+            'img/ArkEnd/Figuras/arknights_endfield_figura_escala_1_7_yvonne_diorama.jpg'
+        ],
+        desc: 'Espectacular figura coleccionable a escala 1/7 de Yvonne, de Arknights: Endfield, producida por Myethos bajo licencia oficial de Hypergryph. Esta edición tipo diorama la presenta sentada en su estación de trabajo, rodeada de pantallas, teclado, brazo mecánico y acabados de altísimo detalle en textura, iluminación visual y esculpido. Una pieza central premium para cualquier colección. Producto 100% oficial con empaque protector. Tiempo estimado de importación: 2 a 3 meses.'
     },
     {
         name: 'Figura Coleccionable Serie Gift+ Perlica Cita Soleada Ver.',
